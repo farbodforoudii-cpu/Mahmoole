@@ -1,0 +1,32 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in \
+           https://www.imarcgroup.com/citric-acid-pricing-report \
+           https://www.imarcgroup.com/xanthan-gum-pricing-report \
+           https://www.imarcgroup.com/guar-gum-pricing-report \
+           https://www.imarcgroup.com/vitamin-c-pricing-report \
+           https://www.imarcgroup.com/phosphoric-acid-pricing-report \
+           https://www.imarcgroup.com/dextrose-pricing-report \
+           https://www.imarcgroup.com/soy-protein-isolate-pricing-report \
+           https://www.expertmarketresearch.com/price-forecast/guar-gum-price-trends \
+           https://www.chemanalyst.com/Pricing-data/citric-acid-1438 \
+           https://www.sunsirs.com/uk/sectors-14.html \
+           https://www.echemi.com/pip/citric-acid-pid_Seven2868.html \
+           https://chemicenter.com/product/xanthan-gam \
+           https://www.cciran.com/ \
+           https://namashimi.com/ \
+           https://bismoot.com/ \
+           https://www.iranemart.com/ \
+           https://vitrinnet.com/c/food-industry-raw-materials \
+           https://torob.com/search/?query=%D8%B2%D8%A7%D9%86%D8%AA%D8%A7%D9%86 \
+           https://setadiran.ir/ \
+           https://www.tgju.org/ ; do
+            r=$(curl -sL -m 25 -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36' -o /tmp/b -w '%{http_code} %{size_download}' "$u" || echo ERR)
+            t=$(grep -o '<title>[^<]*' /tmp/b 2>/dev/null | head -1 | cut -c1-80)
+            echo "$r | $u | $t"
+          done
