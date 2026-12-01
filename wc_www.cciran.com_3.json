@@ -1,0 +1,2667 @@
+
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="html-not-found-page">
+<head>
+    <title>صفحه مورد نظر یافت نشد.</title>
+    <meta http-equiv="Content-type" content="text/html;charset=UTF-8" />
+    <meta name="description" content="سی سی ایران (مرکز شیمی ایران): فروش انواع مواد شیمیایی و تجهیزات آزمایشگاهی، لوازم آرایشی بهداشتی، باغبانی، کشاورزی و ساختمانی" />
+	<meta name="keywords" content="فروشگاه اینترنتی سی سی ایران (مرکز شیمی ایران)" />
+    
+    <meta name="generator" content="nopCommerce" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    
+    
+
+
+
+    <link rel="stylesheet" type="text/css" href="/css/gipqxa7vmjjpktahkzn-bq.styles.rtl.css?v=ObCZcGI29VA5Uivc83xeYFw27ZI" />
+	
+    
+
+
+    <link rel="canonical" href="https://www.cciran.com/page-not-found" />
+
+    <meta name="robots" content="index, follow" />
+
+    
+    
+    
+    <link rel="shortcut icon" href="/icons/icons_0/cciran.ico">
+
+    <script type="text/javascript" src="/js/s0zzyo3qaua7rpczcgrcyg.scripts.js?v=jdZXWbjBaJ86j4aBy2tnQdMBFDU"></script>
+    
+    <!--Powered by nopCommerce - https://www.nopCommerce.com-->
+    
+    
+	<link rel="manifest" href="/manifest.webmanifest" />
+</head>
+<body>
+    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8LpI-zNLGcxEqPhBQWZu8peZAOUDa08ROwsaUfXbxs4RZAr9MeyJk9H3INUSUQcnS7c4LFmM8mmoj3_HQqQHy6myhL-R4ukhU7_Eag2NV3lzo8RawbFrnmHRLrSAo_AGyFmToIBgfU0IXUX9VeS0xmY" />
+    
+
+<div class="ajax-loading-block-window" style="display: none">
+</div>
+<div id="dialog-notifications-success" title="اطلاع رسانی" style="display:none;">
+</div>
+<div id="dialog-notifications-error" title="خطا" style="display:none;">
+</div>
+<div id="dialog-notifications-warning" title="اخطار" style="display:none;">
+</div>
+<div id="bar-notification" class="bar-notification-container" data-close="ببند">
+</div>
+
+<!--[if lte IE 8]>
+    <div style="clear:both;height:59px;text-align:center;position:relative;">
+        <a href="http://www.microsoft.com/windows/internet-explorer/default.aspx" target="_blank">
+            <img src="/Themes/NopshopClassic/Content/images/ie_warning.jpg" height="42" width="820" alt="You are using an outdated browser. For a faster, safer browsing experience, upgrade for free today." />
+        </a>
+    </div>
+<![endif]-->
+<style>
+
+@media screen and (min-width:600px){
+
+#cont{
+    padding-right: 4em;
+    padding-left: 4em;
+}
+}
+</style>
+<div class="master-wrapper-page">
+	<div id="topOfPage"></div>
+	<!--header menu-->
+	
+<header>
+	<div class="bg-white" style="background-color: #fff !important;">
+		
+		<!--search box and login button and logo-->
+		<div class="row bg-white z-3">
+			<div class="col-12 d-lg-none d-block">
+				<div class="basket-reg-button text-end mx-4 position-relative"></div>
+			</div>
+		</div>
+		<div class="row bg-white mt-1" style="max-width: 1576px;margin: 0 auto;">
+			<!-- button menu mobile mode -->
+			<div class="col-lg-1 col-md-2 col-2 my-1 mb-2 my-1 d-none">
+				<div class="clickable-space">
+					<div class="btn-mobile-menu order-first d-none">
+						<button class="btn bg-primary text-black" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight"><i class="bi bi-list fs-22 mx-1 "></i></button>
+					</div>
+					<div class="btn-mobile-menu order-first d-flex d-lg-none">
+						<button class="btn bg-danger text-white" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRightMega" aria-controls="offcanvasRight"><i class="bi bi-list fs-22 mx-1 "></i></button>
+					</div>
+				</div>
+			</div>
+			<!-- button menu mobile mode -->
+			<!-- button login and cart mobile and desktop mode -->
+			<div class="col-lg-4 my-1 order-lg-last mt-lg-2 d-none d-lg-block">
+				<div class="clickable-space">
+
+					<div class="basket-reg-button text-end position-relative">
+								<a href="" class="btn btn-reg animation-3s fs-14 rounded-4" data-bs-toggle="modal" data-bs-target="#loginModal">
+									<i class="bi bi-person position-relative me-1 fs-4"></i> <span class="d-none d-lg-inline-block">ورود / ثبت نام</span>
+								</a>
+
+						<!-- user panel -->
+						<div id="UserPanel" class="user-panel shadow-sm border rounded-4" style="border-radius:15px;">
+							<div style="text-align: center;margin-bottom: 0px;padding: 7px;" class="bg-danger text-white"></div>
+
+							<a href="/Profile/Dashboard" class="panel-item py-2 px-3 text-start text-muted"> <i class="bi bi-person"></i> پنل کاربری  </a>
+							<a href="/order/history" class="panel-item py-2 px-3 text-start text-muted"> <i class="bi bi-bag"></i> سفارشات من </a>
+							<a href="/wishlist" class="panel-item py-2 px-3 text-start text-muted"> <i class="bi bi-heart"></i> علاقمندی های من </a>
+							<a href="/logout" class="panel-item py-2 px-3 text-start text-white" style="color:rgba(var(--bs-danger-rgb),var(--bs-bg-opacity))!important;border-top: 1px solid var(--border-muted) !important;"> <i class="bi bi-power"></i> خروج </a>
+						</div>
+
+						<a href="#" class="btn btn-reg animation-3s fs-14 rounded-4" data-bs-toggle="offcanvas" data-bs-target="#basketmenucart" onclick="GetCart()">
+							<span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger text-white" id="FlyoutShoppingCart">
+								
+
+<div id="flyout-cart2" class="flyout-cart">
+    <div class="mini-shopping-cart">
+        <div class="count">
+				<span>0</span>
+        </div>
+     
+    </div>
+</div>
+
+							</span>
+							<i class="bi bi-bag position-relative me-1 fs-4 m-0"></i>
+						</a>
+					</div>
+				</div>
+			</div>
+
+
+
+			<!-- button login and cart mobile and desktop mode -->
+			<!--logo website desktop and mobile mode -->
+			<div class="col-lg-2 col-md-2 col-2 my-1 mb-2">
+				<div class="clickable-space">
+					<a href="/" class="d-lg-block d-md-block logo-site">
+						<img onerror="this.onerror=null; this.src='/images/default-image.png';" loading="lazy" style="width:100%" alt="سی سی ایران" src="https://www.cciran.com/images/thumbs/0001559_logo.png">
+
+					</a>
+				</div>
+			</div>
+			<!--logo website desktop and mobile mode -->
+			<!--search box -->
+			
+<style>
+
+	.search-box-text::placeholder {
+		color: #414141 !important;
+		opacity: 0.8 !important;
+	}
+
+	#searchIng::placeholder {
+		color: #414141 !important;
+		opacity: 0.8 !important;
+		height: 50px;
+	}
+
+	#searchIng {
+		height: 50px;
+	}
+
+	.search-box-button {
+		height: 50px !important;
+		background-color: #fff;
+	}
+
+	.page-item, .page-link {
+		cursor: pointer;
+	}
+
+</style>
+<div class="col-lg-6 col-md-10 col-10 mt-lg-2 my-1 mb-2">
+	<form method="get" id="small-search-box-form" class="d-flex mx-md-0 search-form position-relative" role="search" style="margin-top:2px;" action="/search">
+			<input style="font-size:14px;color:black !important; padding-right:75px;" type="text" class="form-control d-none d-lg-block rounded-4 py-2 text-secondary search-box-text " id="searchIng" autocomplete="off" name="q" placeholder="جستجوی کالا / دسته‌بندی / برند" aria-label="جستجو در فروشگاه" />
+			<input id="searchIng" value="" class="form-control position-absolute d-block d-lg-none rounded-4 py-2" style="padding-right:75px;" type="text" placeholder="جستجو کن" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight2" aria-controls="offcanvasRight2">
+			<button type="submit" class="button-1 search-box-button btn-search border-0 p-2 fs-20 bg-transparent button-1 search-box-button btn-search p-2 fs-20 bg-transparent end-0 border-0 text-secondary end-0"><i class="bi bi-search" style="position: absolute; top: 12px; right: 12px;"></i></button>
+			<a href="/barcode" class="button-1 search-box-button bg-white btn-search p-2 fs-20 bg-transparent text-secondary end-0 border-0"><i class="bi bi-qr-code" style="position: absolute; top: 12px;right:42px"></i></a>
+				
+				
+			<div id="searchClassic" class="searchbox-filter bg-white shadow-sm p-4" style="display: none;">
+				<div class="row mb-2">
+					<div class="col-lg-4" id="productsTab" onclick="ClickP()">
+						<p class="text-center border productsTabP" style="padding: 2px;border-radius: 15px;">
+							محصول <span id="pCount" style="border-radius: 50px;background: #da4b45;width: 18px;line-height: 18px;font-size: 10px;color: #fff;text-align: center;height: 18px;font-weight: 300;margin-right: 5px;display: inline-block;">0</span>
+						</p>
+					</div>
+					<div class="col-lg-4" id="CategoriesTab" onclick="ClickC()">
+						<p class="text-center border CategoriesTabP" style="padding: 2px;border-radius: 15px;"> دسته بندی <span id="cCount" style="border-radius: 50px;background: #da4b45;width: 18px;line-height: 18px;font-size: 10px;color: #fff;text-align: center;height: 18px;font-weight: 300;margin-right: 5px;display: inline-block;">0</span></p>
+					</div>
+					<div class="col-lg-4" id="ManufacturesTab" onclick="ClickM()">
+						<p class="text-center border ManufacturesTabP" style="padding: 2px;border-radius: 15px;">برند <span id="mCount" style="border-radius: 50px;background: #da4b45;width: 18px;line-height: 18px;font-size: 10px;color: #fff;text-align: center;height: 18px;font-weight: 300;margin-right: 5px;display: inline-block;">0</span></p>
+					</div>
+				</div>
+				<div id="products">
+					<div class="row mb-2" id="sweeep">
+					</div>
+				</div>
+
+				<div id="Categories">
+					<div class="row mb-2" id="sweeepCategory">
+					</div>
+				</div>
+
+				<div id="Manufactures">
+					<div class="row mb-2" id="sweeepManufacturer">
+					</div>
+				</div>
+			</div>
+
+	</form>
+</div>
+
+<!--language select and currency -->
+
+
+</div>
+
+
+
+
+
+			
+
+
+<div class="offcanvas offcanvas-end basket-sec w-100 p-2" tabindex="-1" id="basketmenucart" aria-labelledby="staticBackdropLabel">
+	<div class="offcanvas-header border-bottom border-2 border-light-subtle">
+		<p class="offcanvas-title fs-18 text-secondary" id="staticBackdropLabel">لیست محصولات شما</p>
+		<button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+	</div>
+	<div class="offcanvas-body" style="overflow-x:hidden" style="padding:4px;">
+		<div class="head-basket bg-white text-center border-2">
+			<span class="mt-3 mb-2 d-inline-block">سبد خرید</span>
+		</div>
+		<div id="CartBody" style="padding:4px;">
+
+		</div>
+	</div>
+</div>
+			<!--search box -->
+		</div>
+
+		
+
+
+
+		<style>
+	.hidden {
+		display: none;
+	}
+
+	.alert2 {
+		background-color: #f8d7da;
+		color: red;
+		font-size: 14px;
+		line-height: 25px;
+		border-radius: 10px;
+		border: 1px solid red;
+		margin-bottom: 1em;
+	}
+</style>
+
+<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+	<div class="modal-dialog modal-md">
+		<div class="modal-content rounded-5" style="padding: 2px;border-radius:15px !important">
+			<button type="button" style="margin: 5px 20px;" class="btn-close bg-light" data-bs-dismiss="modal" aria-label="Close"></button>
+			<div class="modal-body rounded-5">
+				<div class="d-flex flex-wrap flex-wrap-reverse mb-3">
+					<div class="p-2 justify-content-center text-center w-75" style="margin: auto">
+						<div class="alert alert-success hidden" role="alert" id="EnterPassword">
+							لطفا کلمه عبور خود را وارد نمایید.
+						</div>
+						<div class="alert alert-success hidden" role="alert" id="SendOTP">
+							<span>رمز یکبارمصرف با موفقیت ارسال شد.</span>
+						</div>
+						<div class="alert alert-danger hidden" role="alert" id="RegexError">
+							<span>فرمت ورودی با موبایل یا ایمیل تطابق ندارد.</span>
+						</div>
+						<div class="alert alert-warning hidden" role="alert" id="RegisterEmail">
+							برای ثبت نام لطفا کلمه عبور خود را وارد نمایید.
+						</div>
+
+						<div class="alert alert-danger hidden" role="alert" id="LoginError">
+							<span id="ErrorText"></span>
+						</div>
+
+						<div class="alert2 alert-danger hidden" role="alert" id="LoginError2">
+							<span id="ErrorText2"></span>
+						</div>
+
+						<p class="text-danger fs-5"> ورود | عضویت </p>
+						<div id="timer-decription" class="hidden">
+							ارسال مجدد کد فعال سازی تا
+							<span id="timer">
+								00:00
+							</span>
+							دیگر
+						</div>
+
+						<p id="show-alertx" class="text-secondary"> موبایل یا ایمیل خود را وارد کنید </p>
+						<div id="input-changex" class="input-group  mb-2 p-1 border rounded-2">
+							<i class="bi bi-phone d-flex align-self-center float-end fs-3"></i>
+							<input id="EmailOrPhone" type="tel" class="form-control border-0 p-3 text-center" placeholder="شماره موبایل یا ایمیل را وارد کنید" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-default">
+						</div>
+						<div id="Password" class="input-group mb-2 p-1 border rounded-2 hidden">
+							<i class="bi bi-key d-flex align-self-center float-end fs-3"></i>
+							<input id="PasswordValue" type="password" class="form-control border-0 p-3 text-center" placeholder="رمز عبور را وارد کنید" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-default">
+						</div>
+						<div id="PasswordRepeat" class="input-group mb-2 p-1 border rounded-2 hidden">
+							<i class="bi bi-key d-flex align-self-center float-end fs-3"></i>
+							<input id="PasswordValueRepeat" type="password" class="form-control border-0 p-3 text-center" placeholder="رمز ورود را دوباره وارد کنید" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-default">
+						</div>
+						<div id="OtpPassword" class="input-group mb-2 p-1 border rounded-2 hidden">
+							<i class="bi bi-key d-flex align-self-center float-end fs-3"></i>
+							<input maxlength="6" id="OtpPasswordValue" oninput="checkLength()" type="password" class="form-control border-0 p-3 text-center" placeholder="رمز پیامک شده را وارد کنید" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-default">
+						</div>
+						<div id="btnlogin" class="btn btn-danger w-100">
+							<i class="bi bi-box-arrow-in-right d-flex align-self-center float-end fs-3"></i> ورود | عضویت
+						</div>
+
+						<div id="btnloginEmail" class="btn btn-danger w-100 hidden">
+							<i class="bi bi-box-arrow-in-right d-flex align-self-center float-end fs-3"></i> ورود با ایمیل
+						</div>
+
+						<div id="btnRegisterAndLoginEmail" class="btn btn-danger w-100 hidden">
+							<i class="bi bi-box-arrow-in-right d-flex align-self-center float-end fs-3"></i> ورود با ایمیل
+						</div>
+
+						<div id="btnloginMobile" class="btn btn-danger w-100 hidden">
+							<i class="bi bi-box-arrow-in-right d-flex align-self-center float-end fs-3"></i> ورود با موبایل
+						</div>
+						<div id="send-activation-code-again" class="btn btn-warning w-100 hidden" style="margin-top:10px;">
+							<i class="bi bi-box-arrow-in-right d-flex align-self-center float-end fs-3"></i> ارسال مجدد
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<input type="hidden" id="countDownDate" />
+
+
+
+	</div>
+	<!--main menu and mega menu-->
+</header>
+
+
+	
+	
+
+
+
+
+
+
+
+
+	
+
+
+
+
+<style>
+	.links {
+		color: black;
+	}
+	
+	.active-easy {
+    background-color: #f8d7da !important;
+    color: #e44073!important;
+    border-radius: 15px;
+	font-weight:bolder !important;
+}
+
+.goftino-wakeup{z-index: 10000 !important}
+</style>
+
+
+<style>
+
+
+
+</style>
+
+<div class="clickable-space">
+	<!--search box and login button and logo-->
+	<!--main menu and mega menu-->
+	<div class="sticky-top fixed-top">
+		<div class="mega-menu">
+			<div class="container-fluid" style="max-width:1640px">
+				<div class="align-items-center">
+					<div class="">
+						<div class="top-menu-menu d-lg-flex d-none">
+							<ul class="navbar-nav">
+									<li class="nav-item"><a href="" class="nav-link border-animate fromRight "><li class="nav-item main-menu-head">
+		<a href="" class="nav-link border-animate fromRight fw-bold">
+			<i class="bi bi-list" style="position: relative; top: 3px;"></i>
+			محصولات
+		</a>
+		<ul class="main-menu mega-container" style="text-align:right;max-width:1560px;margin:0 auto">
+<li class="">
+					<a class="title2 my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%BA%D8%B0%D8%A7%DB%8C%DB%8C" title="مواد اولیه صنایع غذایی"><span class="linked-image"><img loading="lazy" src=/images/MegaMenu/menuimgDesktop-111.png alt="logo"></span><span>مواد اولیه صنایع غذایی</span></a>
+						<ul class="main-menu-sub back-menu">
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%84%D8%A8%D9%86%DB%8C" title="مواد اولیه صنایع لبنی">مواد اولیه صنایع لبنی</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%A2%D8%B1%D8%AF-%D9%88-%D9%86%D8%A7%D9%86" title="مواد اولیه صنایع آرد و نان">مواد اولیه صنایع آرد و نان</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%DA%A9%DB%8C%DA%A9-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DB%8C-%D9%88-%D8%B4%DA%A9%D9%84%D8%A7%D8%AA" title="مواد اولیه صنایع کیک، شیرینی و شکلات">مواد اولیه صنایع کیک، شیرینی و شکلات</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C" title="مواد اولیه صنایع نوشیدنی">مواد اولیه صنایع نوشیدنی</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%DA%A9%D9%86%D8%B3%D8%B1%D9%88-%D9%88-%D8%BA%D8%B0%D8%A7%DB%8C-%D8%A2%D9%85%D8%A7%D8%AF%D9%87" title="مواد اولیه صنایع کنسرو و غذای آماده">مواد اولیه صنایع کنسرو و غذای آماده</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%B1%D9%88%D8%BA%D9%86-%D9%88-%DA%86%D8%B1%D8%A8%DB%8C" title="مواد اولیه صنایع روغن و چربی">مواد اولیه صنایع روغن و چربی</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%81%D8%B1%D8%A2%D9%88%D8%B1%D8%AF%D9%87%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D9%88%D8%AA%D8%A6%DB%8C%D9%86%DB%8C" title="مواد اولیه صنایع فرآورده‌های پروتئینی">مواد اولیه صنایع فرآورده‌های پروتئینی</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%AE%D8%B4%DA%A9%D8%A8%D8%A7%D8%B1-%D9%88-%D8%A7%D8%B3%D9%86%DA%A9" title="مواد اولیه صنایع خشکبار و اسنک">مواد اولیه صنایع خشکبار و اسنک</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%DA%86%D8%A7%D8%B4%D9%86%DB%8C-%D9%88-%D8%B3%D8%B3" title="مواد اولیه صنایع چاشنی و سس">مواد اولیه صنایع چاشنی و سس</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%86%DA%AF%D9%87%D8%AF%D8%A7%D8%B1%D9%86%D8%AF%D9%87-%D9%85%D9%88%D8%A7%D8%AF-%D8%BA%D8%B0%D8%A7%DB%8C%DB%8C" title="نگهدارنده مواد غذایی">نگهدارنده مواد غذایی</a>
+								</li>
+							<div class="mega-menu-bg">
+								<img loading="lazy" src="https://www.cciran.com/images/thumbs/0005910_-_290.webp" alt="category" style="border-radius:15px;">
+							</div>
+						</ul>
+				</li>
+<li class="">
+					<a class="title2 my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%AF%D8%A7%D8%B1%D9%88%DB%8C%DB%8C" title="مواد اولیه صنایع دارویی"><span class="linked-image"><img loading="lazy" src=/images/MegaMenu/menuimgDesktop-73.png alt="logo"></span><span>مواد اولیه صنایع دارویی</span></a>
+						<ul class="main-menu-sub back-menu">
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%AF%D8%B1-%D9%85%DA%A9%D9%85%D9%84-%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%B1%D8%A7%DA%A9%DB%8C-%D9%88-%D8%AF%D8%A7%D8%B1%D9%88%DB%8C%DB%8C" title="مواد اولیه در مکمل‌های خوراکی و دارویی">مواد اولیه در مکمل‌های خوراکی و دارویی</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%AF%D8%A7%D8%B1%D9%88%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AF%D8%A7%D9%85%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C" title="مواد اولیه دارویی در دامپزشکی">مواد اولیه دارویی در دامپزشکی</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%AF%D8%B1-%D8%A2%D9%86%D8%AA%DB%8C-%D8%A7%DA%A9%D8%B3%DB%8C%D8%AF%D8%A7%D9%86-%D9%87%D8%A7" title="مواد اولیه در آنتی اکسیدان‌ها">مواد اولیه در آنتی اکسیدان‌ها</a>
+								</li>
+							<div class="mega-menu-bg">
+								<img loading="lazy" src="https://www.cciran.com/images/thumbs/0006177_-_290.webp" alt="category" style="border-radius:15px;">
+							</div>
+						</ul>
+				</li>
+<li class="">
+					<a class="title2 my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C" title="مواد اولیه صنایع کشاورزی"><span class="linked-image"><img loading="lazy" src=/images/MegaMenu/menuimgDesktop-114.png alt="logo"></span><span>مواد اولیه صنایع کشاورزی</span></a>
+						<ul class="main-menu-sub back-menu">
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%DA%A9%D9%88%D8%AF-%D9%88-%D8%B3%D9%85" title="مواد اولیه محصولات کود و سم">مواد اولیه محصولات کود و سم</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%AE%D9%88%D8%B1%D8%A7%DA%A9-%D8%AF%D8%A7%D9%85-%D9%88-%D8%B7%DB%8C%D9%88%D8%B1" title="مواد اولیه خوراک دام و طیور">مواد اولیه خوراک دام و طیور</a>
+								</li>
+							<div class="mega-menu-bg">
+								<img loading="lazy" src="https://www.cciran.com/images/thumbs/0005911_-_290.webp" alt="category" style="border-radius:15px;">
+							</div>
+						</ul>
+				</li>
+<li class="">
+					<a class="title2 my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D9%88-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C" title="مواد اولیه صنایع آرایشی و بهداشتی"><span class="linked-image"><img loading="lazy" src=/images/MegaMenu/menuimgDesktop-64.png alt="logo"></span><span>مواد اولیه صنایع آرایشی و بهداشتی</span></a>
+						<ul class="main-menu-sub back-menu">
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D8%A7%D9%85%D9%88%D9%84%D8%B3%DB%8C%D9%81%D8%A7%DB%8C%D8%B1%D9%87%D8%A7" title="امولسیفایرها">امولسیفایرها</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D8%B6%D8%AF-%D8%B9%D9%81%D9%88%D9%86%DB%8C-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D9%87%D8%A7" title="ضد عفونی کننده ها">ضد عفونی کننده ها</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B4%D9%88%DB%8C%D9%86%D8%AF%D9%87" title="مواد اولیه محصولات شوینده">مواد اولیه محصولات شوینده</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%AF%D8%B1-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C" title="مواد اولیه در محصولات آرایشی-بهداشتی">مواد اولیه در محصولات آرایشی-بهداشتی</a>
+								</li>
+							<div class="mega-menu-bg">
+								<img loading="lazy" src="https://www.cciran.com/images/thumbs/0005912_-_290.webp" alt="category" style="border-radius:15px;">
+							</div>
+						</ul>
+				</li>
+<li class="">
+					<a class="title2 my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%B4%DB%8C%D9%85%DB%8C%D8%A7%DB%8C%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C" title="مواد شیمیایی صنعتی"><span class="linked-image"><img loading="lazy" src=/images/MegaMenu/menuimgDesktop-63.png alt="logo"></span><span>مواد شیمیایی صنعتی</span></a>
+						<ul class="main-menu-sub back-menu">
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%DA%A9%D8%A7%D8%AA%D8%A7%D9%84%DB%8C%D8%B3%D8%AA%DB%8C-%D9%88-%D8%AC%D8%A7%D8%B0%D8%A8-%D9%87%D8%A7" title="مواد اولیه محصولات کاتالیستی و جاذب ها">مواد اولیه محصولات کاتالیستی و جاذب ها</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%B9%D8%AA-%D8%A2%D8%A8-%D9%88-%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8" title="مواد اولیه صنعت آب و فاضلاب">مواد اولیه صنعت آب و فاضلاب</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D9%BE%D9%84%DB%8C%D9%85%D8%B1%DB%8C-%D9%88-%D9%BE%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9" title="مواد اولیه محصولات پلیمری و پلاستیک">مواد اولیه محصولات پلیمری و پلاستیک</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%B9%D8%AA-%D8%A2%D8%A8%DA%A9%D8%A7%D8%B1%DB%8C-%D9%88-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%DA%A9%D8%A7%D8%B1%DB%8C-%D9%81%D9%84%D8%B2%D8%A7%D8%AA" title="مواد اولیه صنعت آبکاری و پرداختکاری فلزات">مواد اولیه صنعت آبکاری و پرداختکاری فلزات</a>
+								</li>
+							<div class="mega-menu-bg">
+								<img loading="lazy" src="https://www.cciran.com/images/thumbs/0005913_-_290.webp" alt="category" style="border-radius:15px;">
+							</div>
+						</ul>
+				</li>
+<li class="">
+					<a class="title2 my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%B4%DB%8C%D9%85%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87%DB%8C" title="مواد شیمیایی آزمایشگاهی"><span class="linked-image"><img loading="lazy" src=/images/MegaMenu/menuimgDesktop-62.png alt="logo"></span><span>مواد شیمیایی آزمایشگاهی</span></a>
+						<ul class="main-menu-sub back-menu">
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D8%A8%D8%A7%D9%81%D8%B1%D9%87%D8%A7-%D9%88-%D9%85%D8%AD%D9%84%D9%88%D9%84%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF" title="بافرها و محلول‌های استاندارد">بافرها و محلول‌های استاندارد</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%B4%DB%8C%D9%85%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A2%D9%84%DB%8C-%D9%88-%D9%85%D8%B9%D8%AF%D9%86%DB%8C" title="مواد شیمیایی آلی و معدنی">مواد شیمیایی آلی و معدنی</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%B4%DB%8C%D9%85%DB%8C%D8%A7%DB%8C%DB%8C-%DA%A9%D8%B1%D9%88%D9%85%D8%A7%D8%AA%D9%88%DA%AF%D8%B1%D8%A7%D9%81%DB%8C" title="مواد شیمیایی کروماتوگرافی">مواد شیمیایی کروماتوگرافی</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%B4%DB%8C%D9%85%DB%8C%D8%A7%DB%8C%DB%8C-%D8%B9%D9%84%D9%88%D9%85-%D8%B2%DB%8C%D8%B3%D8%AA%DB%8C" title="مواد شیمیایی علوم زیستی">مواد شیمیایی علوم زیستی</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%B4%DB%8C%D9%85%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%AA%DB%8C%DA%A9%D8%A7%D9%84" title="مواد شیمیایی آنالیتیکال">مواد شیمیایی آنالیتیکال</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D8%B9%D8%B1%D9%81%D9%87%D8%A7-%D9%88-%D8%B4%D9%86%D8%A7%D8%B3%D8%A7%DA%AF%D8%B1%D9%87%D8%A7" title="معرف‌ها و شناساگرها">معرف‌ها و شناساگرها</a>
+								</li>
+							<div class="mega-menu-bg">
+								<img loading="lazy" src="https://www.cciran.com/images/thumbs/0005908_-_290.webp" alt="category" style="border-radius:15px;">
+							</div>
+						</ul>
+				</li>
+<li class="">
+					<a class="title2 my-flex-baseline" href="/product-category/laboratory-equipment" title="تجهیزات کنترل محیط و آزمایشگاه"><span class="linked-image"><img loading="lazy" src=/images/MegaMenu/menuimgDesktop-103.png alt="logo"></span><span>تجهیزات کنترل محیط و آزمایشگاه</span></a>
+						<ul class="main-menu-sub back-menu">
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%D9%85%D8%AD%DB%8C%D8%B7-%D9%88-%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87" title="تجهیزات کنترل محیط و آزمایشگاه">تجهیزات کنترل محیط و آزمایشگاه</a>
+								</li>
+									<li>
+										<a class="" href="/product-category/ec-%D9%85%D8%AA%D8%B1" title="EC متر">EC متر</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%D9%85%D9%88%D9%84%D8%AA%DB%8C-%D9%BE%D8%A7%D8%B1%D8%A7%D9%85%D8%AA%D8%B1" title="مولتی پارامتر">مولتی پارامتر</a>
+									</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D8%A7%D8%B3%D9%BE%DA%A9%D8%AA%D8%B1%D9%88%D9%81%D8%AA%D9%88%D9%85%D8%AA%D8%B1" title="اسپکتروفتومتر">اسپکتروفتومتر</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/ph-%D9%85%D8%AA%D8%B1" title="pH متر">pH متر</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%DA%A9%D8%AF%D9%88%D8%B1%D8%AA-%D8%B3%D9%86%D8%AC" title="کدورت سنج">کدورت سنج</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%85%D8%A7%D9%86%DB%8C%D8%AA%D9%88%D8%B1%DB%8C%D9%86%DA%AF-%D8%AF%D8%A7%D8%AF%D9%87-%D9%87%D8%A7" title="مانیتورینگ داده ها">مانیتورینگ داده ها</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%D9%87-%DA%AF%DB%8C%D8%B1%DB%8C-%D9%87%D8%AF%D8%A7%DB%8C%D8%AA-%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C" title="اندازه گیری هدایت الکتریکی">اندازه گیری هدایت الکتریکی</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%D9%87-%DA%AF%DB%8C%D8%B1%DB%8C-%D8%B1%D8%B7%D9%88%D8%A8%D8%AA" title="اندازه گیری رطوبت">اندازه گیری رطوبت</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%D9%87-%DA%AF%DB%8C%D8%B1%DB%8C-%D9%81%D8%B4%D8%A7%D8%B1" title="اندازه گیری فشار">اندازه گیری فشار</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%D9%87-%DA%AF%DB%8C%D8%B1%DB%8C-%D8%AF%D9%85%D8%A7" title="اندازه گیری دما">اندازه گیری دما</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D8%B1%DB%8C%D8%AC%D9%86%D8%AA" title="ریجنت‌ها و معرف‌ها">ریجنت‌ها و معرف‌ها</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87%DB%8C" title="لوازم آزمایشگاهی">لوازم آزمایشگاهی</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%DA%A9%DB%8C%D8%AA%D9%87%D8%A7%DB%8C-%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D8%A2%D8%A8" title="کیت‌های آنالیز آب">کیت‌های آنالیز آب</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA-%D9%85%DA%A9%D8%A7%D9%86%DB%8C%DA%A9%DB%8C" title="تجهیزات مکانیکی">تجهیزات مکانیکی</a>
+								</li>
+							<div class="mega-menu-bg">
+								<img loading="lazy" src="https://www.cciran.com/images/thumbs/0005914_-_290.webp" alt="category" style="border-radius:15px;">
+							</div>
+						</ul>
+				</li>
+<li class="">
+					<a class="title2 my-flex-baseline" href="/product-category/gardening-and-agricultural-supplies" title="باغبانی و کشاورزی"><span class="linked-image"><img loading="lazy" src=/images/MegaMenu/menuimgDesktop-33.png alt="logo"></span><span>باغبانی و کشاورزی</span></a>
+						<ul class="main-menu-sub back-menu">
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%A8%D8%A7%D8%BA%D8%A8%D8%A7%D9%86%DB%8C" title="ابزار باغبانی">ابزار باغبانی</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%DA%A9%D9%88%D8%AF-%D9%85%D8%A7%DB%8C%D8%B9" title="کود مایع">کود مایع</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%DA%A9%D9%88%D8%AF-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-%DA%AF%DB%8C%D8%A7%D9%87%D8%A7%D9%86-%D8%A2%D9%BE%D8%A7%D8%B1%D8%AA%D9%85%D8%A7%D9%86%DB%8C-2" title="کود مخصوص گیاهان آپارتمانی">کود مخصوص گیاهان آپارتمانی</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%DA%A9%D9%88%D8%AF-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-%DA%AF%DB%8C%D8%A7%D9%87%D8%A7%D9%86-%D8%A2%D9%BE%D8%A7%D8%B1%D8%AA%D9%85%D8%A7%D9%86%DB%8C" title="کود مخصوص گیاهان آپارتمانی">کود مخصوص گیاهان آپارتمانی</a>
+								</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C" title="تجهیزات کشاورزی">تجهیزات کشاورزی</a>
+								</li>
+									<li>
+										<a class="" href="/product-category/%D8%A8%D8%A7%D8%BA%D8%A8%D8%A7%D9%86%DB%8C" title="باغبانی">باغبانی</a>
+									</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%D8%AE%D8%A7%DA%A9-%D9%88-%D8%A8%D8%B1%DA%AF-%DA%AF%DB%8C%D8%A7%D9%87" title="خاک  و برگ گیاه">خاک  و برگ گیاه</a>
+								</li>
+									<li>
+										<a class="" href="/product-category/%D9%BE%D9%88%DA%A9%D9%87" title="پوکه">پوکه</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%D9%85%D8%A7%D9%84%DA%86" title="مالچ">مالچ</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%DA%AF%DB%8C%D8%A7%D9%87%DB%8C" title="الیاف گیاهی">الیاف گیاهی</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%D8%AE%D8%A7%DA%A9-%D8%A8%D8%B1%DA%AF" title="خاک برگ">خاک برگ</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%D8%AE%D8%A7%DA%A9-%D9%87%D9%84%D9%86%D8%AF%DB%8C" title="خاک هلندی">خاک هلندی</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%D9%BE%DB%8C%D8%AA-%D9%85%D8%A7%D8%B3" title="پیت ماس">پیت ماس</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%D8%AE%D8%A7%DA%A9-%D8%A7%D8%B1%DA%AF%D8%A7%D9%86%DB%8C%DA%A9" title="خاک ارگانیک">خاک ارگانیک</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%DA%A9%D9%88%DA%A9%D9%88%D9%BE%DB%8C%D8%AA" title="کوکوپیت">کوکوپیت</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%D9%BE%D8%B1%D9%84%DB%8C%D8%AA" title="پرلیت">پرلیت</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%D8%AF%DB%8C%D8%A7%D8%AA%D9%88%D9%85%D9%87" title="دیاتومه">دیاتومه</a>
+									</li>
+								<li>
+									<a class="title my-flex-baseline" href="/product-category/%DA%A9%D9%88%D8%AF" title="کود">کود</a>
+								</li>
+									<li>
+										<a class="" href="/product-category/%DA%A9%D9%88%D8%AF-%D9%85%D8%AE%D8%B5%D9%88%D8%B5" title="کود مخصوص">کود مخصوص</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%DA%A9%D9%88%D8%AF-%D8%AD%DB%8C%D9%88%D8%A7%D9%86%DB%8C" title="کود حیوانی">کود حیوانی</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%DA%A9%D9%88%D8%AF-%D9%88%D8%B1%D9%85%DB%8C-%DA%A9%D9%85%D9%BE%D9%88%D8%B3%D8%AA" title="کود ورمی کمپوست">کود ورمی کمپوست</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%D8%AE%D8%A7%DA%A9-%D9%88-%DA%A9%D9%88%D8%AF" title="خاک و کود">خاک و کود</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%3F%3F%3F-%3F%3F%3F%3F-3" title="کود مایع">کود مایع</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%DA%A9%D9%88%D8%AF-%D8%AC%D8%A7%D9%85%D8%AF" title="کود جامد">کود جامد</a>
+									</li>
+									<li>
+										<a class="" href="/product-category/%DA%A9%D9%88%D8%AF-%D8%B3%D9%87-%D8%A8%DB%8C%D8%B3%D8%AA" title="کود سه بیست">کود سه بیست</a>
+									</li>
+							<div class="mega-menu-bg">
+								<img loading="lazy" src="https://www.cciran.com/images/thumbs/0006182_-_290.webp" alt="category" style="border-radius:15px;">
+							</div>
+						</ul>
+				</li>
+		</ul>
+</li></a></li>
+									<li class="nav-item"><a href="" class="nav-link border-animate fromRight ">
+
+<li class="  ">
+	<a href="/blog" class=" nav-link border-animate fromRight d-inline-block" title="بلاگ" ><span> بلاگ</span></a>
+</li></a></li>
+									<li class="nav-item"><a href="" class="nav-link border-animate fromRight ">
+
+<li class="  ">
+	<a href="/contactus" class=" nav-link border-animate fromRight d-inline-block" title="تماس با ما" ><span> تماس با ما</span></a>
+</li></a></li>
+									<li class="nav-item"><a href="" class="nav-link border-animate fromRight ">
+
+<li class="  ">
+	<a href="/about-us" class=" nav-link border-animate fromRight d-inline-block" title="درباره ما" ><span> درباره ما</span></a>
+</li></a></li>
+								
+								
+							</ul>
+							
+
+						</div>
+					</div>
+
+					
+
+				</div>
+				<!--language select and currency -->
+			</div>
+		</div>
+	</div>
+</div>
+
+
+
+<!--bottom-menu-mobile-->
+<div class="display-menu-mobile bg-white w-100 border border-gray border-bottom-0 rounded-top-4 px-4 py-2 shadow-lg d-lg-none">
+	<div class="row">
+		<a href="/" class="col menu-easy active-easy py-2 pb-2 text-center text-black" id="home-mobile-menu">
+			<i class="bi bi-house"></i>
+			<div class="fs-12"> خانه </div>
+		</a>
+		<a href="#" class="col menu-easy py-2 pb-2 text-center text-black" id="mobile-menu" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRightMega" aria-controls="offcanvasRight">
+			<i class="bi bi-border-all"></i>
+			<div class="fs-12"> منو </div>
+		</a>
+		<a href="/contactus" class="col-2 menuEasy py-2 pb-2 text-center text-black" id="contactus-mobile-menu">
+			<i class="bi bi-telephone"></i>
+			<div class="fs-12"> تماس </div>
+		</a>
+		<a href="#" class="col menu-easy py-2 pb-2 text-center text-black"id="cart-mobile-menu" data-bs-toggle="offcanvas" data-bs-target="#basketmenucart" onclick="GetCart()">
+		<i class="bi bi-cart"></i>
+			<div class="fs-12"> سبد </div>
+		</a>
+		<a href="/Profile/Dashboard" class="col menu-easy py-2 pb-2 text-center text-black" id="profile-mobile-menu">
+			<i class="bi bi-person"></i>
+					<div class="fs-12"> پروفایل </div>
+		</a>
+	</div>
+</div>
+
+
+
+
+
+
+
+
+
+<!--bottom-menu-mobile-->
+<!-----------offcanvas mobile mega------------>
+<div class="offcanvas offcanvas-start w-100 bg-light" tabindex="-1" id="offcanvasRightMega" aria-labelledby="offcanvasRightLabel">
+	<div class="offcanvas-header fix-mega-mobile bg-white border-bottom shadow-sm">
+	
+		<span>  <button type="button" class="rounded-3 bg-danger text-white border-0 p-2" data-bs-dismiss="offcanvas" aria-label="Close"> <i class="bi bi-chevron-right fs-20"></i> </button> بازگشت  </span>
+	</div>
+	<div class="offcanvas-body mx-1 shadow-sm" style="margin-top: 80px;">
+		<div class="tabx">
+		<div class="tabx-second">
+									<button class="tablinks" onclick="openCity(event, 'tx' + 111)">
+										<div class="mega-pic-mobile-tab mb-2">
+											<img loading="lazy" src="/images/MegaMenu/menuimgDesktop-111.png" alt="mega menu image">
+										</div>
+										<span class="fs-12"> مواد اولیه صنایع غذایی </span>
+									</button>								
+									<button class="tablinks" onclick="openCity(event, 'tx' + 73)">
+										<div class="mega-pic-mobile-tab mb-2">
+											<img loading="lazy" src="/images/MegaMenu/menuimgDesktop-73.png" alt="mega menu image">
+										</div>
+										<span class="fs-12"> مواد اولیه صنایع دارویی </span>
+									</button>								
+									<button class="tablinks" onclick="openCity(event, 'tx' + 114)">
+										<div class="mega-pic-mobile-tab mb-2">
+											<img loading="lazy" src="/images/MegaMenu/menuimgDesktop-114.png" alt="mega menu image">
+										</div>
+										<span class="fs-12"> مواد اولیه صنایع کشاورزی </span>
+									</button>								
+									<button class="tablinks" onclick="openCity(event, 'tx' + 64)">
+										<div class="mega-pic-mobile-tab mb-2">
+											<img loading="lazy" src="/images/MegaMenu/menuimgDesktop-64.png" alt="mega menu image">
+										</div>
+										<span class="fs-12"> مواد اولیه صنایع آرایشی و بهداشتی </span>
+									</button>								
+									<button class="tablinks" onclick="openCity(event, 'tx' + 63)">
+										<div class="mega-pic-mobile-tab mb-2">
+											<img loading="lazy" src="/images/MegaMenu/menuimgDesktop-63.png" alt="mega menu image">
+										</div>
+										<span class="fs-12"> مواد شیمیایی صنعتی </span>
+									</button>								
+									<button class="tablinks" onclick="openCity(event, 'tx' + 62)">
+										<div class="mega-pic-mobile-tab mb-2">
+											<img loading="lazy" src="/images/MegaMenu/menuimgDesktop-62.png" alt="mega menu image">
+										</div>
+										<span class="fs-12"> مواد شیمیایی آزمایشگاهی </span>
+									</button>								
+									<button class="tablinks" onclick="openCity(event, 'tx' + 103)">
+										<div class="mega-pic-mobile-tab mb-2">
+											<img loading="lazy" src="/images/MegaMenu/menuimgDesktop-103.png" alt="mega menu image">
+										</div>
+										<span class="fs-12"> تجهیزات کنترل محیط و آزمایشگاه </span>
+									</button>								
+									<button class="tablinks" onclick="openCity(event, 'tx' + 33)">
+										<div class="mega-pic-mobile-tab mb-2">
+											<img loading="lazy" src="/images/MegaMenu/menuimgDesktop-33.png" alt="mega menu image">
+										</div>
+										<span class="fs-12"> باغبانی و کشاورزی </span>
+									</button>								
+								<button class="tablinks">
+									<span class="fs-14"> <a href="https://www.cciran.com/blog">بلاگ</a> </span>
+								</button>
+								<button class="tablinks">
+									<span class="fs-14"> <a href="https://www.cciran.com/topic/about-us">درباره ما</a> </span>
+								</button>
+			</div>
+		</div>
+		<div class="menu-shows-product">
+						<div class="tabcontent tabcontentx tx111" style="margin-top:10px;">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه صنایع لبنی </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%84%D8%A8%D9%86%DB%8C" title="مواد اولیه صنایع لبنی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx111" style="margin-top:10px;">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه صنایع آرد و نان </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%A2%D8%B1%D8%AF-%D9%88-%D9%86%D8%A7%D9%86" title="مواد اولیه صنایع آرد و نان" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx111" style="margin-top:10px;">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه صنایع کیک، شیرینی و شکلات </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%DA%A9%DB%8C%DA%A9-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DB%8C-%D9%88-%D8%B4%DA%A9%D9%84%D8%A7%D8%AA" title="مواد اولیه صنایع کیک، شیرینی و شکلات" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx111" style="margin-top:10px;">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه صنایع نوشیدنی </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C" title="مواد اولیه صنایع نوشیدنی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx111" style="margin-top:10px;">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه صنایع کنسرو و غذای آماده </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%DA%A9%D9%86%D8%B3%D8%B1%D9%88-%D9%88-%D8%BA%D8%B0%D8%A7%DB%8C-%D8%A2%D9%85%D8%A7%D8%AF%D9%87" title="مواد اولیه صنایع کنسرو و غذای آماده" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx111" style="margin-top:10px;">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه صنایع روغن و چربی </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%B1%D9%88%D8%BA%D9%86-%D9%88-%DA%86%D8%B1%D8%A8%DB%8C" title="مواد اولیه صنایع روغن و چربی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx111" style="margin-top:10px;">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه صنایع فرآورده‌های پروتئینی </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%81%D8%B1%D8%A2%D9%88%D8%B1%D8%AF%D9%87%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D9%88%D8%AA%D8%A6%DB%8C%D9%86%DB%8C" title="مواد اولیه صنایع فرآورده‌های پروتئینی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx111" style="margin-top:10px;">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه صنایع خشکبار و اسنک </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%AE%D8%B4%DA%A9%D8%A8%D8%A7%D8%B1-%D9%88-%D8%A7%D8%B3%D9%86%DA%A9" title="مواد اولیه صنایع خشکبار و اسنک" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx111" style="margin-top:10px;">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه صنایع چاشنی و سس </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%DA%86%D8%A7%D8%B4%D9%86%DB%8C-%D9%88-%D8%B3%D8%B3" title="مواد اولیه صنایع چاشنی و سس" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx111" style="margin-top:10px;">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> نگهدارنده مواد غذایی </div>
+									<a href="/product-category/%D9%86%DA%AF%D9%87%D8%AF%D8%A7%D8%B1%D9%86%D8%AF%D9%87-%D9%85%D9%88%D8%A7%D8%AF-%D8%BA%D8%B0%D8%A7%DB%8C%DB%8C" title="نگهدارنده مواد غذایی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx73" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه در مکمل‌های خوراکی و دارویی </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%AF%D8%B1-%D9%85%DA%A9%D9%85%D9%84-%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%B1%D8%A7%DA%A9%DB%8C-%D9%88-%D8%AF%D8%A7%D8%B1%D9%88%DB%8C%DB%8C" title="مواد اولیه در مکمل‌های خوراکی و دارویی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx73" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه دارویی در دامپزشکی </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%AF%D8%A7%D8%B1%D9%88%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AF%D8%A7%D9%85%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C" title="مواد اولیه دارویی در دامپزشکی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx73" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه در آنتی اکسیدان‌ها </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%AF%D8%B1-%D8%A2%D9%86%D8%AA%DB%8C-%D8%A7%DA%A9%D8%B3%DB%8C%D8%AF%D8%A7%D9%86-%D9%87%D8%A7" title="مواد اولیه در آنتی اکسیدان‌ها" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx114" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه محصولات کود و سم </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%DA%A9%D9%88%D8%AF-%D9%88-%D8%B3%D9%85" title="مواد اولیه محصولات کود و سم" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx114" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه خوراک دام و طیور </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%AE%D9%88%D8%B1%D8%A7%DA%A9-%D8%AF%D8%A7%D9%85-%D9%88-%D8%B7%DB%8C%D9%88%D8%B1" title="مواد اولیه خوراک دام و طیور" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx64" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> امولسیفایرها </div>
+									<a href="/product-category/%D8%A7%D9%85%D9%88%D9%84%D8%B3%DB%8C%D9%81%D8%A7%DB%8C%D8%B1%D9%87%D8%A7" title="امولسیفایرها" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx64" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> ضد عفونی کننده ها </div>
+									<a href="/product-category/%D8%B6%D8%AF-%D8%B9%D9%81%D9%88%D9%86%DB%8C-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D9%87%D8%A7" title="ضد عفونی کننده ها" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx64" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه محصولات شوینده </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B4%D9%88%DB%8C%D9%86%D8%AF%D9%87" title="مواد اولیه محصولات شوینده" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx64" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه در محصولات آرایشی-بهداشتی </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%AF%D8%B1-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C" title="مواد اولیه در محصولات آرایشی-بهداشتی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx63" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه محصولات کاتالیستی و جاذب ها </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%DA%A9%D8%A7%D8%AA%D8%A7%D9%84%DB%8C%D8%B3%D8%AA%DB%8C-%D9%88-%D8%AC%D8%A7%D8%B0%D8%A8-%D9%87%D8%A7" title="مواد اولیه محصولات کاتالیستی و جاذب ها" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx63" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه صنعت آب و فاضلاب </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%B9%D8%AA-%D8%A2%D8%A8-%D9%88-%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8" title="مواد اولیه صنعت آب و فاضلاب" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx63" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه محصولات پلیمری و پلاستیک </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D9%BE%D9%84%DB%8C%D9%85%D8%B1%DB%8C-%D9%88-%D9%BE%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9" title="مواد اولیه محصولات پلیمری و پلاستیک" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx63" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد اولیه صنعت آبکاری و پرداختکاری فلزات </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%B5%D9%86%D8%B9%D8%AA-%D8%A2%D8%A8%DA%A9%D8%A7%D8%B1%DB%8C-%D9%88-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%DA%A9%D8%A7%D8%B1%DB%8C-%D9%81%D9%84%D8%B2%D8%A7%D8%AA" title="مواد اولیه صنعت آبکاری و پرداختکاری فلزات" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx62" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> بافرها و محلول‌های استاندارد </div>
+									<a href="/product-category/%D8%A8%D8%A7%D9%81%D8%B1%D9%87%D8%A7-%D9%88-%D9%85%D8%AD%D9%84%D9%88%D9%84%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF" title="بافرها و محلول‌های استاندارد" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx62" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد شیمیایی آلی و معدنی </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%B4%DB%8C%D9%85%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A2%D9%84%DB%8C-%D9%88-%D9%85%D8%B9%D8%AF%D9%86%DB%8C" title="مواد شیمیایی آلی و معدنی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx62" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد شیمیایی کروماتوگرافی </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%B4%DB%8C%D9%85%DB%8C%D8%A7%DB%8C%DB%8C-%DA%A9%D8%B1%D9%88%D9%85%D8%A7%D8%AA%D9%88%DA%AF%D8%B1%D8%A7%D9%81%DB%8C" title="مواد شیمیایی کروماتوگرافی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx62" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد شیمیایی علوم زیستی </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%B4%DB%8C%D9%85%DB%8C%D8%A7%DB%8C%DB%8C-%D8%B9%D9%84%D9%88%D9%85-%D8%B2%DB%8C%D8%B3%D8%AA%DB%8C" title="مواد شیمیایی علوم زیستی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx62" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مواد شیمیایی آنالیتیکال </div>
+									<a href="/product-category/%D9%85%D9%88%D8%A7%D8%AF-%D8%B4%DB%8C%D9%85%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%AA%DB%8C%DA%A9%D8%A7%D9%84" title="مواد شیمیایی آنالیتیکال" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx62" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> معرف‌ها و شناساگرها </div>
+									<a href="/product-category/%D9%85%D8%B9%D8%B1%D9%81%D9%87%D8%A7-%D9%88-%D8%B4%D9%86%D8%A7%D8%B3%D8%A7%DA%AF%D8%B1%D9%87%D8%A7" title="معرف‌ها و شناساگرها" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx103" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> تجهیزات کنترل محیط و آزمایشگاه </div>
+									<a href="/product-category/%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%D9%85%D8%AD%DB%8C%D8%B7-%D9%88-%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87" title="تجهیزات کنترل محیط و آزمایشگاه" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/ec-%D9%85%D8%AA%D8%B1" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/ec-%D9%85%D8%AA%D8%B1" title="EC متر" class="fs-14 text-danger"> EC متر </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%D9%85%D9%88%D9%84%D8%AA%DB%8C-%D9%BE%D8%A7%D8%B1%D8%A7%D9%85%D8%AA%D8%B1" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%D9%85%D9%88%D9%84%D8%AA%DB%8C-%D9%BE%D8%A7%D8%B1%D8%A7%D9%85%D8%AA%D8%B1" title="مولتی پارامتر" class="fs-14 text-danger"> مولتی پارامتر </a>
+													</div>
+												</div>
+											</div>
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx103" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> اسپکتروفتومتر </div>
+									<a href="/product-category/%D8%A7%D8%B3%D9%BE%DA%A9%D8%AA%D8%B1%D9%88%D9%81%D8%AA%D9%88%D9%85%D8%AA%D8%B1" title="اسپکتروفتومتر" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx103" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> pH متر </div>
+									<a href="/product-category/ph-%D9%85%D8%AA%D8%B1" title="pH متر" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx103" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> کدورت سنج </div>
+									<a href="/product-category/%DA%A9%D8%AF%D9%88%D8%B1%D8%AA-%D8%B3%D9%86%D8%AC" title="کدورت سنج" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx103" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> مانیتورینگ داده ها </div>
+									<a href="/product-category/%D9%85%D8%A7%D9%86%DB%8C%D8%AA%D9%88%D8%B1%DB%8C%D9%86%DA%AF-%D8%AF%D8%A7%D8%AF%D9%87-%D9%87%D8%A7" title="مانیتورینگ داده ها" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx103" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> اندازه گیری هدایت الکتریکی </div>
+									<a href="/product-category/%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%D9%87-%DA%AF%DB%8C%D8%B1%DB%8C-%D9%87%D8%AF%D8%A7%DB%8C%D8%AA-%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C" title="اندازه گیری هدایت الکتریکی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx103" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> اندازه گیری رطوبت </div>
+									<a href="/product-category/%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%D9%87-%DA%AF%DB%8C%D8%B1%DB%8C-%D8%B1%D8%B7%D9%88%D8%A8%D8%AA" title="اندازه گیری رطوبت" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx103" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> اندازه گیری فشار </div>
+									<a href="/product-category/%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%D9%87-%DA%AF%DB%8C%D8%B1%DB%8C-%D9%81%D8%B4%D8%A7%D8%B1" title="اندازه گیری فشار" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx103" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> اندازه گیری دما </div>
+									<a href="/product-category/%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%D9%87-%DA%AF%DB%8C%D8%B1%DB%8C-%D8%AF%D9%85%D8%A7" title="اندازه گیری دما" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx103" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> ریجنت‌ها و معرف‌ها </div>
+									<a href="/product-category/%D8%B1%DB%8C%D8%AC%D9%86%D8%AA" title="ریجنت‌ها و معرف‌ها" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx103" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> لوازم آزمایشگاهی </div>
+									<a href="/product-category/%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87%DB%8C" title="لوازم آزمایشگاهی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx103" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> کیت‌های آنالیز آب </div>
+									<a href="/product-category/%DA%A9%DB%8C%D8%AA%D9%87%D8%A7%DB%8C-%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D8%A2%D8%A8" title="کیت‌های آنالیز آب" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx103" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> تجهیزات مکانیکی </div>
+									<a href="/product-category/%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA-%D9%85%DA%A9%D8%A7%D9%86%DB%8C%DA%A9%DB%8C" title="تجهیزات مکانیکی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx33" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> ابزار باغبانی </div>
+									<a href="/product-category/%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%A8%D8%A7%D8%BA%D8%A8%D8%A7%D9%86%DB%8C" title="ابزار باغبانی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx33" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> کود مایع </div>
+									<a href="/product-category/%DA%A9%D9%88%D8%AF-%D9%85%D8%A7%DB%8C%D8%B9" title="کود مایع" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx33" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> کود مخصوص گیاهان آپارتمانی </div>
+									<a href="/product-category/%DA%A9%D9%88%D8%AF-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-%DA%AF%DB%8C%D8%A7%D9%87%D8%A7%D9%86-%D8%A2%D9%BE%D8%A7%D8%B1%D8%AA%D9%85%D8%A7%D9%86%DB%8C-2" title="کود مخصوص گیاهان آپارتمانی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx33" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> کود مخصوص گیاهان آپارتمانی </div>
+									<a href="/product-category/%DA%A9%D9%88%D8%AF-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-%DA%AF%DB%8C%D8%A7%D9%87%D8%A7%D9%86-%D8%A2%D9%BE%D8%A7%D8%B1%D8%AA%D9%85%D8%A7%D9%86%DB%8C" title="کود مخصوص گیاهان آپارتمانی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx33" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> تجهیزات کشاورزی </div>
+									<a href="/product-category/%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C" title="تجهیزات کشاورزی" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%D8%A8%D8%A7%D8%BA%D8%A8%D8%A7%D9%86%DB%8C" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%D8%A8%D8%A7%D8%BA%D8%A8%D8%A7%D9%86%DB%8C" title="باغبانی" class="fs-14 text-danger"> باغبانی </a>
+													</div>
+												</div>
+											</div>
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx33" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> خاک  و برگ گیاه </div>
+									<a href="/product-category/%D8%AE%D8%A7%DA%A9-%D9%88-%D8%A8%D8%B1%DA%AF-%DA%AF%DB%8C%D8%A7%D9%87" title="خاک  و برگ گیاه" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%D9%BE%D9%88%DA%A9%D9%87" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%D9%BE%D9%88%DA%A9%D9%87" title="پوکه" class="fs-14 text-danger"> پوکه </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%D9%85%D8%A7%D9%84%DA%86" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%D9%85%D8%A7%D9%84%DA%86" title="مالچ" class="fs-14 text-danger"> مالچ </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%DA%AF%DB%8C%D8%A7%D9%87%DB%8C" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%DA%AF%DB%8C%D8%A7%D9%87%DB%8C" title="الیاف گیاهی" class="fs-14 text-danger"> الیاف گیاهی </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%D8%AE%D8%A7%DA%A9-%D8%A8%D8%B1%DA%AF" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%D8%AE%D8%A7%DA%A9-%D8%A8%D8%B1%DA%AF" title="خاک برگ" class="fs-14 text-danger"> خاک برگ </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%D8%AE%D8%A7%DA%A9-%D9%87%D9%84%D9%86%D8%AF%DB%8C" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%D8%AE%D8%A7%DA%A9-%D9%87%D9%84%D9%86%D8%AF%DB%8C" title="خاک هلندی" class="fs-14 text-danger"> خاک هلندی </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%D9%BE%DB%8C%D8%AA-%D9%85%D8%A7%D8%B3" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%D9%BE%DB%8C%D8%AA-%D9%85%D8%A7%D8%B3" title="پیت ماس" class="fs-14 text-danger"> پیت ماس </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%D8%AE%D8%A7%DA%A9-%D8%A7%D8%B1%DA%AF%D8%A7%D9%86%DB%8C%DA%A9" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%D8%AE%D8%A7%DA%A9-%D8%A7%D8%B1%DA%AF%D8%A7%D9%86%DB%8C%DA%A9" title="خاک ارگانیک" class="fs-14 text-danger"> خاک ارگانیک </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%DA%A9%D9%88%DA%A9%D9%88%D9%BE%DB%8C%D8%AA" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%DA%A9%D9%88%DA%A9%D9%88%D9%BE%DB%8C%D8%AA" title="کوکوپیت" class="fs-14 text-danger"> کوکوپیت </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%D9%BE%D8%B1%D9%84%DB%8C%D8%AA" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%D9%BE%D8%B1%D9%84%DB%8C%D8%AA" title="پرلیت" class="fs-14 text-danger"> پرلیت </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%D8%AF%DB%8C%D8%A7%D8%AA%D9%88%D9%85%D9%87" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%D8%AF%DB%8C%D8%A7%D8%AA%D9%88%D9%85%D9%87" title="دیاتومه" class="fs-14 text-danger"> دیاتومه </a>
+													</div>
+												</div>
+											</div>
+								</div>
+							</div>
+						</div>
+						<div class="tabcontent tabcontentx tx33" style="margin-top:10px;display:none">
+							<div class="tabiner shadow-sm">
+								<div class="d-flex justify-content-between p-2 border-bottom mb-2">
+									<div class="fs-12"> کود </div>
+									<a href="/product-category/%DA%A9%D9%88%D8%AF" title="کود" class="fs-14 text-danger"> مشاهده همه </a>
+								</div>
+								<div class="row">
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%DA%A9%D9%88%D8%AF-%D9%85%D8%AE%D8%B5%D9%88%D8%B5" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%DA%A9%D9%88%D8%AF-%D9%85%D8%AE%D8%B5%D9%88%D8%B5" title="کود مخصوص" class="fs-14 text-danger"> کود مخصوص </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%DA%A9%D9%88%D8%AF-%D8%AD%DB%8C%D9%88%D8%A7%D9%86%DB%8C" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%DA%A9%D9%88%D8%AF-%D8%AD%DB%8C%D9%88%D8%A7%D9%86%DB%8C" title="کود حیوانی" class="fs-14 text-danger"> کود حیوانی </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%DA%A9%D9%88%D8%AF-%D9%88%D8%B1%D9%85%DB%8C-%DA%A9%D9%85%D9%BE%D9%88%D8%B3%D8%AA" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%DA%A9%D9%88%D8%AF-%D9%88%D8%B1%D9%85%DB%8C-%DA%A9%D9%85%D9%BE%D9%88%D8%B3%D8%AA" title="کود ورمی کمپوست" class="fs-14 text-danger"> کود ورمی کمپوست </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%D8%AE%D8%A7%DA%A9-%D9%88-%DA%A9%D9%88%D8%AF" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%D8%AE%D8%A7%DA%A9-%D9%88-%DA%A9%D9%88%D8%AF" title="خاک و کود" class="fs-14 text-danger"> خاک و کود </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%3F%3F%3F-%3F%3F%3F%3F-3" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%3F%3F%3F-%3F%3F%3F%3F-3" title="کود مایع" class="fs-14 text-danger"> کود مایع </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%DA%A9%D9%88%D8%AF-%D8%AC%D8%A7%D9%85%D8%AF" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%DA%A9%D9%88%D8%AF-%D8%AC%D8%A7%D9%85%D8%AF" title="کود جامد" class="fs-14 text-danger"> کود جامد </a>
+													</div>
+												</div>
+											</div>
+											<div class="col-4">
+												<div class="bg-white text-center px-1 py-2 rounded-3 my-1">
+													<a href="/product-category/%DA%A9%D9%88%D8%AF-%D8%B3%D9%87-%D8%A8%DB%8C%D8%B3%D8%AA" class="mega-pic-mobile">
+														<img loading="lazy" src="https://www.cciran.com/images/default-image.png" alt="mega menu image">
+													</a >
+													<div class="mega-text-mobile fs-12 mt-3">
+														<a href="/product-category/%DA%A9%D9%88%D8%AF-%D8%B3%D9%87-%D8%A8%DB%8C%D8%B3%D8%AA" title="کود سه بیست" class="fs-14 text-danger"> کود سه بیست </a>
+													</div>
+												</div>
+											</div>
+								</div>
+							</div>
+						</div>
+		</div>
+	</div>
+</div>
+
+<!-----------end offcanvases------------>
+
+
+
+	<div class="master-wrapper-content container-fluid" id="cont" style="max-width:1676px">
+		
+		<div class="master-column-wrapper">
+			
+
+
+<div class="center-1">
+   
+    
+
+
+<div class="my-5">
+	<div class="container">
+		<div class="row">
+			<div class="col-12">
+				<div class="bg-white rounded-5 p-5 text-center">
+					<div class="my-3 bg-light rounded-4 text-secondary fs-20 p-3"> خطا در نمایش سایت </div>
+					<div class="bg-light p-5 border border-secondary-subtle rounded-5 text-center">
+						<i class="bi bi-shield-fill-exclamation fs-1 text-secondary"></i>
+						<h1 class="text-muted fs-1 my-4"> صفحه مورد نظر یافت نشد. </h1>
+						<div class="mx-5">
+							<div class="row">
+								<div class="btn btn-secondary text-white my-4 w-50 mx-auto"> <i class="bi bi-house-door fs-18"></i> صفحه اصلی </div>
+							</div>
+							<div class="page-body">
+								
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</div>
+	</div>
+	<div class="py-3"></div>
+</div>
+
+  
+</div>
+
+
+
+		</div>
+
+	</div>
+
+	
+
+<style>
+
+
+
+
+	@media(max-width: 992px) {
+		.footer-top-heading {
+			margin-top: 15px;
+			font-size: 12px;
+			text-align: center;
+		}
+
+		.footer-top-image {
+			display: block !important;
+			margin: auto;
+			text-align: center;
+		}
+	}
+
+	.image-item {
+		cursor: pointer;
+		max-width: 100px;
+		padding: 15px;
+		background: white;
+		border-radius: 5px;
+		margin: 5px;
+	}
+
+
+	.item {
+		margin: 0 5px !important;
+		margin-top: 15px;
+		display: flex;
+		align-items: center;
+		width: 110px;
+		height: 110px;
+		justify-content: center;
+		background: #fff;
+		border-radius: 16px;
+	}
+</style>
+<!--footer-->
+<footer>
+	<div class="container d-none d-md-block d-lg-block">
+		<div class="footer-main pb-4">
+			<div class="row">
+				<div class="col-lg-9 px-5 px-lg-3">
+					<div class="row  d-none d-lg-flex">
+						<div class="col-lg-4 col-6">
+							<p class="fs-16 mb-4 mt-4">لینک ها</p>
+									<a class="d-block text-secondary fs-14 mt-2" href="/contactus">تماس با ما</a>
+						</div>
+						<div class="col-lg-4 col-6">
+							<p class="fs-16 mb-4 mt-4">خدمات مشتریان</p>
+									<a href="/topic/%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D9%88-%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA" class="d-block text-secondary fs-14 mt-2">قوانین و مقررات</a>
+									<a href="/topic/shipping-returns" class="d-block text-secondary fs-14 mt-2">ارسال و برگشت محصول</a>
+									<a href="/topic/about-us" class="d-block text-secondary fs-14 mt-2">درباره ما</a>
+									<a class="d-block text-secondary fs-14 mt-2" href="/blog">بلاگ</a>
+						</div>
+						<div class="col-lg-4 col-6">
+							<p class="fs-16 mb-4 mt-4">خدمات کاربران</p>
+									<a href="/topic/conditions-of-use" class="d-block text-secondary fs-14 mt-2">قوانین و مقررات</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-3 col-12 px-5 px-lg-3">
+
+
+					
+
+
+					<div class="mt-4 text-secondary">ما را در شبکه های اجتماعی دنبال کنید</div>
+					<div class="mt-3">
+							<div class="d-inline-block ms-2 filter-color mt-3" id="instagramDiv">
+								<a href="https://www.instagram.com/ccirancom/profilecard/?igsh=MTFjcjJxOGdjMmFkZw==" class="bg-danger-subtle text-danger py-2 px-3 rounded-4 fs-12 mt-3">  <i class="bi bi-instagram fs-18" style="position: relative;top:3px; margin-left:3px"></i>  اینستاگرام  </a>
+
+							</div>
+							<div class="d-inline-block ms-2 filter-color mt-3" id="TelegramDiv">
+								<a href="https://t.me/cciran_support" class="bg-info-subtle text-info py-2 px-3 rounded-4 fs-12 mt-3"> <i class="bi bi-telegram fs-18" style="position: relative;top:3px; margin-left:3px"></i>  تلگرام  </a>
+
+							</div>
+							<div class="d-inline-block ms-2 filter-color mt-3" id="WhatsappDiv">
+								<a href="https://wa.me/989108480714" class="bg-success-subtle text-success py-2 px-3 rounded-4 fs-12 mt-3"> <i class="bi bi-whatsapp fs-18" style="position: relative;top:3px; margin-left:3px"></i> واتساپ </a>
+
+							</div>
+
+
+
+
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="footer-bott py-3">
+		<div class="container d-none d-md-block d-lg-block">
+			<div class="row">
+
+				<div class="col-lg-6">
+					<div class="row">
+
+						<div class="col-lg-4 col-md-3 col-3 my-1 mb-2 order-lg-first">
+							<div class="clickable-space">
+								<a href="/" class="d-lg-block d-md-block logo-site-footer-desk">
+									<img onerror="this.onerror=null; this.src='/images/default-image.png';" loading="lazy" style="width:100%" alt="سی سی ایران" src="https://www.cciran.com/images/thumbs/0001559_logo.png">
+
+								</a>
+
+							</div>
+
+						</div>
+
+					</div>
+					<div class="mt-1">
+
+						<!--logo website desktop and mobile mode -->
+						<div class="mt-1 pe-4 ps-3
+							<p class="text-secondary fs-14" style="line-height:2em;text-align: justify;">
+
+							فروشگاه اینترنتی 'سی سی ایران' (مرکز شیمی ایران) متعلق به شرکت راتین تجارت ثمین بوده و با هدف تولید، تامین و واردات مواد اولیه و تجهیزات مورد نیاز صنایع داروئی، غذائی، آرایشی بهداشتی، کشاورزی، آزمایشگاهی و نیازهای پژوهشی و دانشگاهی فعالیت می نماید.
+							</p>
+						</div>
+
+						<a href="#" class="mt-4 fs-14 px-3 py-2 text-secondary rounded-4 border border-secondary text-center d-inline-block ms-3" style="cursor: pointer;"> <i class="bi bi-chevron-up" style="position: relative; top: 3px; margin-left: 3px;"></i> بازگشت به بالا </a>
+					</div>
+				</div>
+				<div class="col-lg-3">
+					<div class="mt-1 ms-4">
+						<p class="fs-16 my-4"> سی سی ایران </p>
+						<div class="mt-1" style="line-height:2em;">
+							<div class="text-secondary fs-14"><i class="bi bi-phone text-secondary fs-18"></i> <a class="text-secondary" href="tel:09108480714"> 09108480714 </a> </div>
+									<div class="text-secondary fs-14"><i class="bi bi-telephone text-secondary fs-18"></i> <a class="text-secondary" href="tel:32519 (021)"> 32519 (021) </a> </div>
+									<div class="text-secondary fs-14"><i class="bi bi-envelope text-secondary fs-18"></i> info@cciran.com </div>
+							<div class="text-secondary fs-14"><i class="bi bi-geo-alt text-secondary fs-18"></i> <a class="text-secondary" target="_blank" href="https://maps.google.com/maps?f=q&hl=en&ie=UTF8&oe=UTF8&geocode=&q=&#x62A;&#x647;&#x631;&#x627;&#x646;&#x60C; &#x62E;&#x6CC;&#x627;&#x628;&#x627;&#x646; &#x634;&#x647;&#x6CC;&#x62F; &#x628;&#x647;&#x634;&#x62A;&#x6CC;&#x60C; &#x62E;&#x6CC;&#x627;&#x628;&#x627;&#x646; &#x6A9;&#x627;&#x648;&#x648;&#x633;&#x6CC; &#x641;&#x631;&#x60C; &#x6A9;&#x648;&#x686;&#x647; &#x646;&#x6A9;&#x6CC;&#x633;&#x627;&#x60C; &#x67E;&#x644;&#x627;&#x6A9; 30 &#x63A;&#x631;&#x628;&#x6CC;&#x60C; &#x648;&#x627;&#x62D;&#x62F; 5">&#x62A;&#x647;&#x631;&#x627;&#x646;&#x60C; &#x62E;&#x6CC;&#x627;&#x628;&#x627;&#x646; &#x634;&#x647;&#x6CC;&#x62F; &#x628;&#x647;&#x634;&#x62A;&#x6CC;&#x60C; &#x62E;&#x6CC;&#x627;&#x628;&#x627;&#x646; &#x6A9;&#x627;&#x648;&#x648;&#x633;&#x6CC; &#x641;&#x631;&#x60C; &#x6A9;&#x648;&#x686;&#x647; &#x646;&#x6A9;&#x6CC;&#x633;&#x627;&#x60C; &#x67E;&#x644;&#x627;&#x6A9; 30 &#x63A;&#x631;&#x628;&#x6CC;&#x60C; &#x648;&#x627;&#x62D;&#x62F; 5</a> </div>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-3">
+					<div class="ms-1" style="margin-top:2em;margin-bottom:2em;">
+						<div class="box-container ">
+							<div class="namad row">
+
+										<div class="item col-md-3 col-4 mt-2" style="margin:5px !important;">
+											<a referrerpolicy="origin" target="_blank" href="https://trustseal.enamad.ir/?id=137869&amp;Code=xJRdU24iMHQBHJMcAQQf">
+												<img referrerpolicy="origin" src="https://www.cciran.com/images/thumbs/0005145_ENAMADpng.parspng.com_.png" alt="" code="xJRdU24iMHQBHJMcAQQf" style="cursor: pointer;width: 100px;background: white;border-radius: 7px;cursor:pointer">
+											</a>
+										</div>
+												<div class="item col-md-3 col-4 mt-2" style="margin:5px !important;">
+													<a referrerpolicy='origin' target='_blank' href='https://logo.samandehi.ir/Verify.aspx?id=162262&p=rfthgvkauiwkuiwkgvkauiwk'><img referrerpolicy='origin' src='https://www.cciran.com/images/thumbs/0005144_samandehi.png' alt='' style='cursor:pointer;width:100px' code='rfthgvkauiwkuiwkgvkauiwk'></a>
+												</div>
+							</div>
+							
+		
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+				<div class="footer-foot bg-dark text-center py-3 d-none d-md-block d-lg-block"> <a class="text-light fs-14"> © کلیه حقوق این سایت محفوظ و متعلق به شرکت راتین تجارت ثمین می باشد - 1405 </a> </div>
+
+
+
+
+
+
+
+	<style>
+		.logo-site-footer {
+			display: block;
+			padding-top: 25px;
+			width: 220px;
+			margin: auto;
+		}
+
+		.description-footer {
+			text-align: justify;
+			color: #616161;
+			padding: 10px;
+		}
+
+		.namads {
+			text-align: center;
+			margin: auto;
+		}
+
+		.adresses-footer {
+			padding: 15px;
+			margin: auto;
+		}
+	</style>
+
+	<div class="footer-mobile d-block d-md-none d-lg-none bg-white" style="margin-top:-15px;">
+
+
+
+		<div class="py-3">
+			<a href="/" class="logo-site-footer">
+
+				<img onerror="this.onerror=null; this.src='/images/default-image.png';" loading="lazy" style="width:100%" alt="سی سی ایران" src="https://www.cciran.com/images/thumbs/0001559_logo.png">
+
+
+			</a>
+
+
+
+			<div>
+
+				<h3 class="mb-2 fs-16 fw-bold text-center" style="margin-top: 25px;"> فروشگاه <span> سی سی ایران <span> </h3>
+				<div class="description-footer px-4">  فروشگاه اینترنتی 'سی سی ایران' (مرکز شیمی ایران) متعلق به شرکت راتین تجارت ثمین بوده و با هدف تولید، تامین و واردات مواد اولیه و تجهیزات مورد نیاز صنایع داروئی، غذائی، آرایشی بهداشتی، کشاورزی، آزمایشگاهی و نیازهای پژوهشی و دانشگاهی فعالیت می نماید.  </div>
+
+				<div class="mt-2 mb-4 text-center" ">
+						<div class="d-inline-block ms-2 filter-color mt-3" id="instagramDiv">
+							<a href="https://www.instagram.com/ccirancom/profilecard/?igsh=MTFjcjJxOGdjMmFkZw==" class="bg-danger-subtle text-danger py-2 px-3 rounded-4 fs-12 mt-3">  <i class="bi bi-instagram fs-18" style="position: relative;top:3px; margin-left:3px"></i>  اینستاگرام  </a>
+
+						</div>
+						<div class="d-inline-block ms-2 filter-color mt-3" id="TelegramDiv">
+							<a href="https://t.me/cciran_support" class="bg-info-subtle text-info py-2 px-3 rounded-4 fs-12 mt-3"> <i class="bi bi-telegram fs-18" style="position: relative;top:3px; margin-left:3px"></i>  تلگرام  </a>
+
+						</div>
+						<div class="d-inline-block ms-2 filter-color mt-3" id="WhatsappDiv">
+							<a href="https://wa.me/989108480714" class="bg-success-subtle text-success py-2 px-3 rounded-4 fs-12 mt-3"> <i class="bi bi-whatsapp fs-18" style="position: relative;top:3px; margin-left:3px"></i> واتساپ </a>
+
+						</div>
+
+
+
+
+				</div>
+
+				<div class="box-container ">
+					<div class="namad row">
+
+								<div class="item col-md-4 col-4 mt-2" style="margin:5px !important;">
+									<a referrerpolicy="origin" target="_blank" href="https://trustseal.enamad.ir/?id=137869&amp;Code=xJRdU24iMHQBHJMcAQQf">
+										<img referrerpolicy="origin" src="https://www.cciran.com/images/thumbs/0005145_ENAMADpng.parspng.com_.png" alt="" code="xJRdU24iMHQBHJMcAQQf" style="cursor: pointer;width: 100px;background: white;border-radius: 7px;cursor:pointer">
+									</a>
+								</div>
+										<div class="item col-md-4 col-4 mt-2" style="margin:5px !important;">
+											<a referrerpolicy='origin' target='_blank' href='https://logo.samandehi.ir/Verify.aspx?id=162262&p=rfthgvkauiwkuiwkgvkauiwk'><img referrerpolicy='origin' src='https://www.cciran.com/images/thumbs/0005144_samandehi.png' alt='' style='cursor:pointer;width:100px' code='rfthgvkauiwkuiwkgvkauiwk'></a>
+										</div>
+					</div>
+				</div>
+				<div class="adresses-footer px-4">
+
+
+					<span class="me-2"><i class="bi bi-telephone fs-18"></i> شماره تماس:  </span><span class="fs-14"> <a class="me-2 text-black" href="tel:09108480714"> 09108480714 </a> </span>
+							<span class="text-black fs-14"> <a class="text-black" href="tel:32519 (021)"> 32519 (021) </a> </span>
+					<hr>
+					<span class="me-2"><i class="bi bi-geo-alt text-black fs-18"></i> نشانی:  </span>	<span class="text-black fs-14"> <a class="text-black" target="_blank" href="https://maps.google.com/maps?f=q&hl=en&ie=UTF8&oe=UTF8&geocode=&q=&#x62A;&#x647;&#x631;&#x627;&#x646;&#x60C; &#x62E;&#x6CC;&#x627;&#x628;&#x627;&#x646; &#x634;&#x647;&#x6CC;&#x62F; &#x628;&#x647;&#x634;&#x62A;&#x6CC;&#x60C; &#x62E;&#x6CC;&#x627;&#x628;&#x627;&#x646; &#x6A9;&#x627;&#x648;&#x648;&#x633;&#x6CC; &#x641;&#x631;&#x60C; &#x6A9;&#x648;&#x686;&#x647; &#x646;&#x6A9;&#x6CC;&#x633;&#x627;&#x60C; &#x67E;&#x644;&#x627;&#x6A9; 30 &#x63A;&#x631;&#x628;&#x6CC;&#x60C; &#x648;&#x627;&#x62D;&#x62F; 5">&#x62A;&#x647;&#x631;&#x627;&#x646;&#x60C; &#x62E;&#x6CC;&#x627;&#x628;&#x627;&#x646; &#x634;&#x647;&#x6CC;&#x62F; &#x628;&#x647;&#x634;&#x62A;&#x6CC;&#x60C; &#x62E;&#x6CC;&#x627;&#x628;&#x627;&#x646; &#x6A9;&#x627;&#x648;&#x648;&#x633;&#x6CC; &#x641;&#x631;&#x60C; &#x6A9;&#x648;&#x686;&#x647; &#x646;&#x6A9;&#x6CC;&#x633;&#x627;&#x60C; &#x67E;&#x644;&#x627;&#x6A9; 30 &#x63A;&#x631;&#x628;&#x6CC;&#x60C; &#x648;&#x627;&#x62D;&#x62F; 5</a> </span>
+
+
+				</div>
+
+				<div>
+
+
+
+								<div class="footer-foot bg-dark text-center py-3 d-block d-md-none d-lg-none" style="margin-bottom:60px;"> <a class="text-light fs-14"> © کلیه حقوق این سایت محفوظ و متعلق به شرکت راتین تجارت ثمین می باشد - 1405 </a> </div>
+</footer>
+	<a id="brandsPage-backToUp-button"> <i class="bi bi-arrow-up fs-20"></i> </a>
+	
+		    
+	
+</div>
+
+
+
+
+
+
+    <script type="text/javascript" src="/js/e8wfsjdhehqzlvwk7o56zg.scripts.js?v=ENcaDaDCkbAOeTRlrxNYTekoh_g"></script>
+    <script type="text/javascript">
+					$("#small-search-box-form").on("submit", function (event) {
+						var searchText2 = document.getElementById("searchIng").value;
+						var len2 = 3;
+						if (searchText2.length < len2) {
+							alert('\u0644\u0637\u0641\u0627 \u0686\u0646\u062F \u06A9\u0644\u0645\u0647 \u06A9\u0644\u06CC\u062F\u06CC \u0628\u0631\u0627\u06CC \u062C\u0633\u062A\u062C\u0648 \u0648\u0627\u0631\u062F \u06A9\u0646\u06CC\u062F');
+							$("#searchIng").focus();
+							event.preventDefault();
+						}
+					});
+				</script>
+
+<script type="text/javascript">
+
+					$(document).ready(function () {
+						let debounceTimer;
+
+						$('#searchIng').on('input', function () {
+							clearTimeout(debounceTimer);
+							debounceTimer = setTimeout(function () {
+								let query = $('#searchIng').val();
+								// Trigger the search after the user stops typing
+
+								var len = 3;
+								var searchText = document.getElementById("searchIng").value;
+								if (searchText != "") {
+									if (searchText.length >= len) {
+										$("#loading").show();
+										$("#search_result").hide();
+										$("#searchClassic").hide();
+										$(".resD").remove();
+										$.ajax({
+											type: "GET",
+											url: '/catalog/searchtermautocomplete',
+											contentType: "application/json; charset=utf-8",
+											data: {
+												"term": searchText
+											},
+											datatype: "json",
+											success: function (data) {
+												if (data != null) {
+
+													var filteredData = data.filter(function (item) {
+														return item.type === "Product";
+													});
+													var filteredData2 = data.filter(function (item) {
+														return item.type === "Category";
+													});
+
+													var filteredData3 = data.filter(function (item) {
+														return item.type === "Manufacturer";
+													});
+
+													$("#pCount").text(filteredData.length);
+													$("#cCount").text(filteredData2.length);
+													$("#mCount").text(filteredData3.length);
+
+													$("#loading").hide();
+													$("#search_result").show();
+													$("#searchClassic").show();
+
+													if(filteredData.length == 0 && filteredData2.length == 0 && filteredData3.length == 0)
+													{
+														$("#pCount").text(data.length);
+
+														for (var i = 0; i < data.length; i++) {
+															$("#sweeep").append('<div class="col-lg-6 resD"><a href="' + data[i].producturl + '" class="card m-1 px-3 py-1 border-light-subtle"><div class="row"><span class="col-4 p-1 d-inline-block search-cat-classic"><img loading="lazy" src="' + data[i].productpictureurl + '" class="card-img-top" alt="' + data[i].label + '"></span><span class="col-8 text-center d-inline-block"><div class="card-title fs-14 text-secondary mt-3">' + data[i].label + '</div><div class="card-title fs-14 text-secondary mt-3" style="color: rgba(var(--bs-danger-rgb), var(--bs-text-opacity)) !important;">' + '</div></span></div></a></div>')
+														}
+													}
+													else
+													{
+														for (var i = 0; i < filteredData.length; i++) {
+															if(filteredData[i].price == null) continue;
+															$("#sweeep").append('<div class="col-lg-6 resD"><a href="' + filteredData[i].producturl + '" class="card m-1 px-3 py-1 border-light-subtle"><div class="row"><span class="col-4 p-1 d-inline-block search-cat-classic"><img loading="lazy" src="' + filteredData[i].productpictureurl + '" class="card-img-top" alt="' + filteredData[i].label + '"></span><span class="col-8 text-center d-inline-block"><div class="card-title fs-14 text-secondary mt-3">' + filteredData[i].label + '</div><div class="card-title fs-14 text-secondary mt-3" style="color: rgba(var(--bs-danger-rgb), var(--bs-text-opacity)) !important;">' + filteredData[i].price.toLocaleString() + '</div></span></div></a></div>')
+														}
+
+														for (var i = 0; i < filteredData2.length; i++) {
+															$("#sweeepCategory").append('<a class="fs-14 text-black p-2 border-bottom resD" href="' + filteredData2[i].producturl + '">' + filteredData2[i].label + '</a>')
+														}
+
+														for (var i = 0; i < filteredData3.length; i++) {
+															$("#sweeepManufacturer").append('<a class="fs-14 text-black p-2 border-bottom resD" href="' + filteredData3[i].producturl + '">' + filteredData3[i].label + '</a>')
+														}
+													}
+												}
+											},
+											error: function () {
+												console.log("An Error Occurd :(");
+											}
+										});
+									}
+								}
+
+
+							}, 1000); // 300ms delay after user stops typing
+						});
+					});
+				</script>
+
+<script type="text/javascript">
+	$(document).ready(function () {
+		$("#Categories").hide();
+		$("#Manufactures").hide();
+		$(".productsTabP").css("background-color","#eceff1");
+
+		$("#Categories2").hide();
+		$("#Manufactures2").hide();
+		$(".productsTabP2").css("background-color","#eceff1");
+
+		$("#loading").hide();
+		$("#loading2").hide();
+	});
+</script>
+
+<script type="text/javascript">
+	function ClickP(){
+			$("#products").show();
+			$("#Categories").hide();
+			$("#Manufactures").hide();
+
+			$(".productsTabP").css("background-color","#eceff1");
+			$(".CategoriesTabP").css("background-color","white");
+			$(".ManufacturesTabP").css("background-color","white");
+
+			$("#products2").show();
+			$("#Categories2").hide();
+			$("#Manufactures2").hide();
+
+			$(".productsTabP2").css("background-color","#eceff1");
+			$(".CategoriesTabP2").css("background-color","white");
+			$(".ManufacturesTabP2").css("background-color","white");
+	}
+
+	function ClickC(){
+			$("#products").hide();
+			$("#Categories").show();
+			$("#Manufactures").hide();
+
+			$(".productsTabP").css("background-color","white");
+			$(".CategoriesTabP").css("background-color","#eceff1");
+			$(".ManufacturesTabP").css("background-color","white");
+
+			$("#products2").hide();
+			$("#Categories2").show();
+			$("#Manufactures2").hide();
+
+			$(".productsTabP2").css("background-color","white");
+			$(".CategoriesTabP2").css("background-color","#eceff1");
+			$(".ManufacturesTabP2").css("background-color","white");
+	}
+
+	function ClickM(){
+			$("#products").hide();
+			$("#Categories").hide();
+			$("#Manufactures").show();
+
+			$(".productsTabP").css("background-color","white");
+			$(".CategoriesTabP").css("background-color","white");
+			$(".ManufacturesTabP").css("background-color","#eceff1");
+
+			$("#products2").hide();
+			$("#Categories2").hide();
+			$("#Manufactures2").show();
+
+			$(".productsTabP2").css("background-color","white");
+			$(".CategoriesTabP2").css("background-color","white");
+			$(".ManufacturesTabP2").css("background-color","#eceff1");
+	}
+</script>
+
+<script type="text/javascript">
+	var validateEmail = (email) => {
+		return String(email)
+			.toLowerCase()
+			.match(
+				/^[^\s@]+@[^\s@]+\.[^\s@]+$/
+			);
+	};
+
+	var validateMobile = (mobile) => {
+		return String(mobile)
+			.match(
+				/^0[0-9]{2,}[0-9]{7,}$/
+			);
+	};
+	var exp;
+	$("#btnlogin").click(function () {
+		var value = $("#EmailOrPhone").val();
+
+
+		if (validateEmail(value)) {
+			$.ajax({
+				type: "GET",
+				url: '/LoginRegister/CheckEmailIsIn',
+				contentType: "application/json; charset=utf-8",
+				data: { "email": value },
+				async: true,
+				datatype: "json",
+				complete: function (data) {
+					var isIn = data.responseText;
+					if (isIn == "true") {
+						$("#EnterPassword").removeClass("hidden");
+						$("#RegexError").addClass("hidden");
+						$("#SendOTP").addClass("hidden");
+						$("#RegisterEmail").addClass("hidden");
+
+						$("#Password").removeClass("hidden");
+						$("#PasswordRepeat").addClass("hidden");
+						$("#OtpPassword").addClass("hidden");
+
+						$("#btnloginEmail").removeClass("hidden");
+						$("#btnloginMobile").addClass("hidden");
+						$("#btnRegisterAndLoginEmail").addClass("hidden");
+						$("#btnlogin").addClass("hidden");
+					}
+					else {
+						$("#EnterPassword").removeClass("hidden");
+						$("#RegexError").addClass("hidden");
+						$("#SendOTP").addClass("hidden");
+						$("#RegisterEmail").addClass("hidden");
+
+						$("#Password").removeClass("hidden");
+						$("#PasswordRepeat").removeClass("hidden");
+						$("#OtpPassword").addClass("hidden");
+
+						$("#btnloginEmail").addClass("hidden");
+						$("#btnRegisterAndLoginEmail").removeClass("hidden");
+						$("#btnloginMobile").addClass("hidden");
+						$("#btnlogin").addClass("hidden");
+					}
+				},
+				error: function () {
+					return false;
+				}
+			});
+		}
+		else if (validateMobile(value)) {
+			var ress;
+			$.ajax({
+				type: "GET",
+				url: '/LoginRegister/GetActivationCode',
+				contentType: "application/json; charset=utf-8",
+				data: { "phonenumber": value },
+				async: true,
+				datatype: "json",
+				complete: function (data) {
+					var isOk = false;
+					if (data != null) {
+						if (data.responseJSON != null) {
+							ress = data.responseJSON;
+							if (data.responseJSON.message == "success") {
+								isOk = true;
+								var timestamp = data.responseJSON;
+								var utcTime = new Date(timestamp.expireDate);
+								var temp = utcTime;
+								exp = temp;
+								document.getElementById("countDownDate").value = temp;
+								// Update the count down every 1 second
+								var x = setInterval(function () {
+									console.log("timestamp : " + timestamp);
+									console.log("utcTime : " + utcTime);
+									console.log("temp : " + temp);
+									console.log("exp : " + exp);
+								
+									// Get today's date and time
+									var now = new Date().getTime();
+									// var now2 = new Date();
+									console.log("now : " + now);
+									
+									// Find the distance between now and the count down date
+									var date = new Date(document.getElementById("countDownDate").value);
+									var distance = Date.parse(date) - now;
+
+									console.log("date : " + date);
+									console.log("distance : " + distance);
+
+									// Time calculations for days, hours, minutes and seconds
+									var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+									var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+									console.log("minutes : " + minutes);
+									console.log("seconds : " + seconds);
+
+									var strMinutes = "";
+									if (minutes > -1 && minutes < 10) {
+										strMinutes = "0" + minutes;
+									} else {
+										strMinutes = minutes;
+									}
+									var strSeconds = "";
+									if (seconds > -1 && seconds < 10) {
+										strSeconds = "0" + seconds;
+									} else {
+										strSeconds = seconds;
+									}
+									var ele = document.getElementById("timer");
+									if (minutes >= 0 && strSeconds >= 0) {
+										ele.innerHTML = strMinutes + ":" + strSeconds;
+									}
+									if (ele.innerHTML == "00:00") {
+										$("#timer-decription").addClass("hidden");
+										$("#send-activation-code-again").removeClass("hidden");
+									} else {
+										$("#timer-decription").removeClass("hidden");
+										$("#send-activation-code-again").addClass("hidden");
+									}
+								}, 1000);
+
+								if (isOk) {
+									$("#btnloginEmail").addClass("hidden");
+									$("#btnloginMobile").removeClass("hidden");
+									$("#btnRegisterAndLoginEmail").addClass("hidden");
+									$("#btnlogin").addClass("hidden");
+
+									$("#EnterPassword").addClass("hidden");
+									$("#RegexError").addClass("hidden");
+									$("#SendOTP").removeClass("hidden");
+									$("#RegisterEmail").addClass("hidden");
+
+									$("#Password").addClass("hidden");
+									$("#PasswordRepeat").addClass("hidden");
+									$("#OtpPassword").removeClass("hidden");
+								}
+							}
+							else {
+								if (data.responseJSON.message != "success") {
+									$("#LoginError2").removeClass("hidden");
+									$("#ErrorText2").text(ress.message);
+									return false;
+								}
+
+							}
+						}
+					}
+
+				},
+				error: function () {
+					return false;
+				}
+			});
+
+
+
+		}
+		else {
+			$("#EnterPassword").addClass("hidden");
+			$("#RegexError").removeClass("hidden");
+			$("#SendOTP").addClass("hidden");
+			$("#RegisterEmail").addClass("hidden");
+		}
+	});
+
+	$("#btnloginEmail").click(function () {
+		var email = $("#EmailOrPhone").val();
+		var password = $("#PasswordValue").val();
+		var returnUrl = window.location.href;
+		$.ajax({
+			type: "POST",
+			url: '/LoginRegister/LoginWithEmail',
+			contentType: "application/x-www-form-urlencoded",
+			data: { "Email": email, "Password": password, "returnUrl": returnUrl, "isNew": false },
+			async: true,
+			datatype: "json",
+			complete: function (data) {
+				var response = data.responseText;
+				if (response == "Homepage") {
+					window.location.href = "/";
+					window.reload();
+				}
+				else if (response == "CustomerNotExist") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("کاربر وجود ندارد.");
+				}
+				else if (response == "Deleted") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("کاربر حذف شده است.");
+				}
+				else if (response == "NotActive") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("کاربر فعال نیست.");
+				}
+				else if (response == "NotRegistered") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("کاربر ثبت نشده است");
+				}
+				else if (response == "LockedOut") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("کاربر لاک شده است.");
+				}
+				else if (response == "WrongCredentials") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("کاربر نامعتبر است.");
+				}
+				else {
+					window.location.href = response;
+					window.reload();
+				}
+			},
+			error: function () {
+				return false;
+			}
+		});
+	});
+
+	$("#btnRegisterAndLoginEmail").click(function () {
+		var email = $("#EmailOrPhone").val();
+		var password = $("#PasswordValue").val();
+		var passwordRepeat = $("#PasswordValueRepeat").val();
+		if (password != passwordRepeat) {
+			$("#LoginError").removeClass("hidden");
+			$("#ErrorText").text("کلمه عبور و تکرار آن یکسان نیست");
+			return;
+		}
+		var returnUrl = window.location.href;
+		$.ajax({
+			type: "POST",
+			url: '/LoginRegister/LoginWithEmail',
+			contentType: "application/x-www-form-urlencoded",
+			data: { "Email": email, "Password": password, "returnUrl": returnUrl, "isNew": true },
+			async: true,
+			datatype: "json",
+			complete: function (data) {
+				var response = data.responseText;
+				if (response == "Homepage") {
+					window.location.href = "/";
+					window.reload();
+				}
+				else if (response == "CustomerNotExist") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("کاربر وجود ندارد.");
+				}
+				else if (response == "Deleted") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("کاربر حذف شده است.");
+				}
+				else if (response == "NotActive") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("کاربر فعال نیست.");
+				}
+				else if (response == "NotRegistered") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("کاربر ثبت نشده است");
+				}
+				else if (response == "LockedOut") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("کاربر لاک شده است.");
+				}
+				else if (response == "WrongCredentials") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("کاربر نامعتبر است.");
+				}
+				else if (response == "RegisterError") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("خطایی در ثبت نام کاربر رخ داده است.");
+				}
+				else {
+					window.location.href = response;
+					window.reload();
+				}
+			},
+			error: function () {
+				return false;
+			}
+		});
+	});
+
+	$("#send-activation-code-again").click(function () {
+		var value = $("#EmailOrPhone").val();
+		if (validateMobile(value)) {
+			$.ajax({
+				type: "GET",
+				url: '/LoginRegister/GetActivationCode',
+				contentType: "application/json; charset=utf-8",
+				data: { "phonenumber": value },
+				async: true,
+				datatype: "json",
+				complete: function (data) {
+					var timestamp = data.responseJSON;
+					var utcTime = new Date(timestamp.expireDate);
+					var temp = utcTime;
+					document.getElementById("countDownDate").value = temp;
+
+					// Update the count down every 1 second
+					var x = setInterval(function () {
+						// Get today's date and time
+						var now = new Date().getTime();
+						// Find the distance between now and the count down date
+						var date = new Date(document.getElementById("countDownDate").value);
+						var distance = Date.parse(date) - now;
+						// Time calculations for days, hours, minutes and seconds
+						var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+						var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+						var strMinutes = "";
+						if (minutes > -1 && minutes < 10) {
+							strMinutes = "0" + minutes;
+						} else {
+							strMinutes = minutes;
+						}
+
+						var strSeconds = "";
+						if (seconds > -1 && seconds < 10) {
+							strSeconds = "0" + seconds;
+						} else {
+							strSeconds = seconds;
+						}
+
+						var ele = document.getElementById("timer");
+						if (minutes >= 0 && strSeconds >= 0) {
+							ele.innerHTML = strMinutes + ":" + strSeconds;
+
+						}
+
+						// if (ele.innerHTML == "00:00") {
+						// 	$("#timer-decription").addClass("hidden");
+						// 	$("#send-activation-code-again").removeClass("hidden");
+						// } else {
+						// 	$("#timer-decription").removeClass("hidden");
+						// 	$("#send-activation-code-again").addClass("hidden");
+						// }
+					}, 1000);
+				},
+				error: function () {
+					return false;
+				}
+			});
+
+			$("#btnloginEmail").addClass("hidden");
+			$("#btnloginMobile").removeClass("hidden");
+			$("#btnRegisterAndLoginEmail").addClass("hidden");
+			$("#btnlogin").addClass("hidden");
+
+			$("#EnterPassword").addClass("hidden");
+			$("#RegexError").addClass("hidden");
+			$("#SendOTP").removeClass("hidden");
+			$("#RegisterEmail").addClass("hidden");
+
+			$("#Password").addClass("hidden");
+			$("#PasswordRepeat").addClass("hidden");
+			$("#OtpPassword").removeClass("hidden");
+
+		}
+		else {
+			$("#EnterPassword").addClass("hidden");
+			$("#RegexError").removeClass("hidden");
+			$("#SendOTP").addClass("hidden");
+			$("#RegisterEmail").addClass("hidden");
+		}
+	});
+
+	function checkLength() {
+		var input = document.getElementById("OtpPasswordValue");
+		if (input.value.length === 6) {
+			document.getElementById("btnloginMobile").click();
+		}
+	}
+
+	$("#btnloginMobile").click(function () {
+		var mobile = $("#EmailOrPhone").val();
+		var otpPassword = $("#OtpPasswordValue").val();
+
+		var returnUrl = window.location.href;
+		$.ajax({
+			type: "POST",
+			url: '/LoginRegister/LoginWithMobile',
+			contentType: "application/x-www-form-urlencoded",
+			data: {
+				"Username": mobile,
+				"Email": "test@gmail.com",
+				"Password": otpPassword,
+				"returnUrl": returnUrl,
+				// "activationCodeExpiredDateModel": exp
+			},
+			async: true,
+			datatype: "json",
+			complete: function (data) {
+				var response = data.responseText;
+				if (response == "Homepage") {
+					window.location.href = "/";
+					window.reload();
+				}
+				else if (response == "NullModel") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("خطا در دیتای ارسالی.");
+				}
+				else if (response == "Expire") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("کد فعال سازی منقضی شده است.");
+				}
+				else if (response == "ManyRequest") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("تعداد دفعات ارسال کد بیش از حد مجاز است لطفا دقایقی دیگر درخواست دوباره کد بدهید.");
+				}
+				else if (response == "Error") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("خطای غیر منتظره");
+				}
+				else if (response == "RegisteredRoleError") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("'Registered' role could not be loaded.");
+				}
+				else if (response == "CustomerInfo") {
+					window.location.href = "/";
+					window.reload();
+				}
+				else if (response == "RegisterError") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("خطایی در ثبت نام کاربر رخ داده است.");
+				}
+				else if (response == "WrongCredentials") {
+					$("#LoginError").removeClass("hidden");
+					$("#ErrorText").text("کاربر نامعتبر است.");
+				}
+				else {
+					window.location.href = response;
+					window.reload();
+				}
+			},
+			error: function () {
+				return false;
+			}
+		});
+	});
+
+	var intervalId = window.setInterval(function () {
+		$(".alert").addClass("hidden");
+	}, 60000);
+
+	var intervalId = window.setInterval(function () {
+		$(".alert2").addClass("hidden");
+	}, 30000);
+
+
+
+</script>
+
+<script type="text/javascript">
+	$(document).ready(function () {
+		$('#UserPanel').hide();
+		$('#UserOnline').mouseover(function () {
+			$('#UserPanel').show(100);
+		});
+
+		$('#UserPanel').mouseleave(function () {
+			$('#UserPanel').hide();
+		});
+
+
+		$('#searchClassic').hide();
+		$('#searchFilter').hide();
+
+		$('html').click(function(e) {
+			var target = $(e.target);
+				if (!target.is('#searchClassic') && !target.is('#small-search-box-form') && !target.is('#searchIng') && !target.is('.productsTabP') && !target.is('.CategoriesTabP') && !target.is('.ManufacturesTabP'))
+				{
+				$('#searchClassic').hide();
+				$('#searchFilter').hide();
+			}
+		});
+
+
+
+var offsetY2 = 0;  
+
+$("#UserOnline").mouseenter(function() {  
+    $('#UserPanel').show(100);  
+}).mousemove(function(event) {  
+    var mouseX = event.pageX;  
+    var mouseY = event.pageY;  
+
+    var elementOffset = $(this).offset();  
+    var elementX = elementOffset.left;  
+    var elementY = elementOffset.top;  
+
+    var offsetX = mouseX - elementX;  
+    var offsetY = mouseY - elementY;  
+    offsetY2 = mouseY - elementY;  
+
+    if (offsetX >= 130 || offsetX <= 1) {  
+        $('#UserPanel').hide();  
+    }  
+});  
+
+$("#UserOnline").mouseleave(function() {  
+     
+    if (!$('#UserPanel').is(':hover')) {  
+        $('#UserPanel').hide();  
+    }  
+});  
+
+$("#UserPanel").mouseenter(function() {  
+     
+}).mouseleave(function() {  
+    $('#UserPanel').hide();  
+});  
+
+
+
+
+		GetCart();
+	});
+
+	function GetCart() {
+		var options = { "backdrop": "static", keyboard: true };
+		$.ajax({
+			type: "GET",
+			url: '/Cart/GetCart',
+			contentType: "application/json; charset=utf-8",
+			data: {
+			},
+			datatype: "json",
+			success: function (data) {
+				$("#CartBody").html(data);
+			},
+			error: function(xhr, status, error) {
+				var err = eval("(" + xhr.responseText + ")");
+				console.log(err.Message);
+			}
+		});
+	}
+</script>
+
+<script type="text/javascript">
+		// var localized_data = {
+		// 	AjaxCartFailure: "محصول با موفقیت اضافه نشد . لطفا صقحه را مجدد بارگزاری نمایید"
+		// };
+		// AjaxCart.init(false, '.header-links .cart-qty', '.header-links .wishlist-qty', '#flyout-cart', localized_data);
+	</script>
+
+<script type="text/javascript">
+
+$("#mobile-menu").click(function(){
+    document.querySelectorAll(".display-menu-mobile a").forEach(a => {
+        a.classList.remove("active-easy");
+    });
+
+        document.getElementById("mobile-menu")?.classList.add("active-easy");
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+    let current = window.location.pathname.toLowerCase();
+
+    if (current.length > 1 && current.endsWith("/")) {
+        current = current.slice(0, -1);
+    }
+
+    document.querySelectorAll(".display-menu-mobile a").forEach(a => {
+
+        const href = (a.getAttribute("href") || "").toLowerCase();
+
+        // ❌ هر چیزی که صفحه جدید باز نمی‌کنه فعال نمیشه
+        if (
+            href === "#" || 
+            a.hasAttribute("data-bs-toggle") || 
+            a.hasAttribute("onclick")
+        ) {
+            return;
+        }
+
+        let normalizedHref = href;
+        if (normalizedHref.length > 1 && normalizedHref.endsWith("/")) {
+            normalizedHref = normalizedHref.slice(0, -1);
+        }
+
+        if (normalizedHref === current) {
+            a.classList.add("active-easy");
+        } else {
+            a.classList.remove("active-easy");
+        }
+    });
+
+    // ✔ پروفایل را دستی فعال کن
+    if (current.startsWith("/customer")) {
+        document.getElementById("profile-mobile-menu")?.classList.add("active-easy");
+    }
+
+});
+</script>
+
+<script type="text/javascript">
+	function OpenSubCats(id)
+	{
+		$('#submenu-open-' + id).slideToggle();
+	}
+</script>
+
+<script type="text/javascript">
+     
+        // دکمه‌ را دریافت کنید  
+const backToTopBtn = document.getElementById('brandsPage-backToUp-button');  
+
+// وقتی کاربر به پایین اسکرول می‌کند، دکمه نمایش داده می‌شود  
+window.onscroll = function() {  
+    if (document.body.scrollTop > 600 || document.documentElement.scrollTop > 600) {  
+        backToTopBtn.style.display = "flex";  
+    } else {  
+        backToTopBtn.style.display = "none";  
+    }  
+};  
+
+// وقتی دکمه کلیک می‌شود، به بالا اسکرول می‌کند  
+backToTopBtn.onclick = function() {  
+    window.scrollTo({  
+        top: 0,  
+        behavior: "smooth" // باعث اسکرول نرم می‌شود  
+    });  
+};
+
+    </script>
+
+<script type="text/javascript">
+  !function(){var i="SXJ89B",a=window,d=document;function g(){var g=d.createElement("script"),s="https://www.goftino.com/widget/"+i,l=localStorage.getItem("goftino_"+i);g.async=!0,g.src=l?s+"?o="+l:s;d.getElementsByTagName("head")[0].appendChild(g);}"complete"===d.readyState?g():a.attachEvent?a.attachEvent("onload",g):a.addEventListener("load",g,!1);}();
+</script>
+
+<script type="text/javascript">
+    !function (t, e, n) {
+        t.yektanetAnalyticsObject = n, t[n] = t[n] || function () {
+            t[n].q.push(arguments)
+        }, t[n].q = t[n].q || [];
+        var a = new Date, r = a.getFullYear().toString() + "0" + a.getMonth() + "0" + a.getDate() + "0" + a.getHours(),
+            c = e.getElementsByTagName("script")[0], s = e.createElement("script");
+        s.id = "ua-script-5LcgDwMz"; s.dataset.analyticsobject = n;
+        s.async = 1; s.type = "text/javascript";
+        s.src = "https://cdn.yektanet.com/rg_woebegone/scripts_v3/5LcgDwMz/rg.complete.js?v=" + r, c.parentNode.insertBefore(s, c)
+    }(window, document, "yektanet");
+</script>
+
+
+    
+    
+
+	<script nws-csp-add-nonce='true'>'serviceWorker'in navigator&&navigator.serviceWorker.register('/serviceworker', { scope: '/' })</script></body>
+</html>
