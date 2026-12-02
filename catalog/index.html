@@ -93,6 +93,28 @@ body.dm .rh{top:clamp(34px,5vh,44px)}
 .toc .n{color:var(--amber);font-size:14px;min-width:20px;text-align:left}
 .toc .p{font-size:13px;color:var(--mute)}
 
+
+/* story-style contents */
+.circles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.8vh,26px) 8px;justify-items:center;align-content:center}
+.cir{display:flex;flex-direction:column;align-items:center;gap:9px;width:100%;opacity:0;transform:scale(.6) translateY(14px);filter:blur(8px);transition:opacity .7s,transform .8s cubic-bezier(.3,1.4,.5,1),filter .7s;transition-delay:calc(var(--i) * 70ms + .15s)}
+.pg.on .cir{opacity:1;transform:none;filter:none}
+.ring{--s:clamp(76px,22vw,112px);position:relative;width:var(--s);height:var(--s);border-radius:50%;padding:3px;display:block;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.ring:before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(#F3EBDD,#F2A65A,#B8682C,#F2A65A,#F3EBDD);animation:spin 7s linear infinite;transition:opacity .5s}
+.ring:after{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(246,239,230,.26);opacity:0;transition:opacity .6s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring .in{position:relative;z-index:1;display:grid;place-items:center;width:100%;height:100%;border-radius:50%;overflow:hidden;border:3px solid #2E1F14;background:rgba(40,28,18,.9)}
+.ring img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;transform:scale(2.05);transform-origin:var(--fx,48%) var(--fy,74%);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.ring .in svg{width:46%;height:46%;color:var(--cream)}
+.cir.ico .ring .in{background:radial-gradient(circle at 50% 35%,rgba(242,166,90,.35),rgba(40,28,18,.95) 70%)}
+.pgno{position:absolute;z-index:2;bottom:-6px;left:50%;transform:translateX(-50%);background:var(--cream);color:var(--dark);font-size:10.5px;line-height:1.6;border-radius:99px;padding:0 8px;white-space:nowrap;box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.cir .nm{font-size:13.5px;line-height:1.35;text-align:center;color:var(--ink)}
+.cir.seen .ring:before{opacity:0;animation-play-state:paused}
+.cir.seen .ring:after{opacity:1}
+.cir.seen .nm{color:var(--mute)}
+@media(hover:hover){.cir:hover .ring{transform:translateY(-4px)}.cir:hover .ring img{transform:scale(2.3)}}
+.cir:active .ring{transform:scale(.94)}
+.hint2{font-size:14px!important}
+
 /* product */
 .plate-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(16px,4.5vw,64px);align-items:center;height:100%;max-height:640px}
 .plate{position:relative;aspect-ratio:4/5;max-height:62vh;width:100%;display:grid;place-items:center;border-radius:32px;overflow:hidden}
@@ -215,13 +237,14 @@ body.dm .rh{top:clamp(34px,5vh,44px)}
   .specs div:nth-child(n+3){display:none}
   .terms{grid-template-columns:minmax(0,1fr)}
   .toc-grid .lead{display:none}
+  .toc-grid{gap:18px}
   .seal{top:auto;bottom:9%;width:84px}
   .mb.sm{display:none}
   .plate .ph{object-position:50% 72%}
   .lrow .t small{display:none}
 }
 @media(max-height:740px) and (max-width:820px){.plate{height:19vh}.plate .cap{display:none}.use{display:none}.pricebox .big{font-size:40px}.vars b{font-size:30px}.pname{font-size:28px}.pricebox .lbl{display:none}.lrow{padding:5px 2px}.toc button{padding:5px 2px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.st>*{opacity:1;transform:none}.draw .bd{stroke-dashoffset:0}.draw .lb{opacity:1}.frame i{clip-path:none!important}.folio{opacity:.05;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.st>*{opacity:1;transform:none}.cir{opacity:1;transform:none;filter:none}.draw .bd{stroke-dashoffset:0}.draw .lb{opacity:1}.frame i{clip-path:none!important}.folio{opacity:.05;transform:none}}
 @media print{
   html,body{background:#fff;color:#1A120B;overflow:visible;height:auto}.bgimg{display:none}.book{position:static;overflow:visible;height:auto}
   :root{--ink:#1A120B;--ink2:#3a2c20;--mute:#6b5a4a;--line:#d9cfc2;--cream:#1A120B;--dark:#fff}
@@ -317,8 +340,8 @@ const INDUSTRIES = [["all","همه"],["meat","گوشتی"],["dairy","لبنی"],
   <section class="pg" data-name="فهرست" data-tab="ف" id="tocPg">
     <div class="rh"><span id="rh1"></span><span>فهرست</span></div>
     <div class="sheet"><div class="toc-grid">
-      <div class="st"><p class="kick">فهرست مطالب</p><h2 class="h2">آنچه در این کاتالوگ می‌خوانید</h2><p class="lead" id="about"></p></div>
-      <ol class="toc st" id="toc"></ol>
+      <div class="st"><p class="kick">فهرست</p><h2 class="h2">هر دایره، یک برگ</h2><p class="lead" id="about"></p><p class="lead hint2">روی هر دایره بزنید تا مستقیم به همان برگ بروید. حلقه دایره‌هایی که دیده‌اید خاکستری می‌شود.</p></div>
+      <div class="circles" id="toc"></div>
     </div></div>
     <span class="folio">۲</span>
   </section>
@@ -511,8 +534,13 @@ $("#prods").innerHTML = PRODUCTS.map((p, k) => {
 
 /* ---------- contents ---------- */
 const listNo = PG0 + PRODUCTS.length;
-$("#toc").innerHTML = PRODUCTS.map((p, k) => `<li><button data-go="${p.id}"><span class="n">${faN(k + 1)}</span><span class="t">${esc(p.name)}</span><span class="lead2"></span><span class="p">برگ ${faN(PG0 + k)}</span></button></li>`).join("")
-  + `<li><button data-go="listPg"><span class="n">◆</span><span class="t">لیست قیمت یک‌جا</span><span class="lead2"></span><span class="p">برگ ${faN(listNo)}</span></button></li>`;
+const FOCAL = {P01:"--fx:48%;--fy:72%", P02:"--fx:45%;--fy:76%", P03:"--fx:42%;--fy:74%", P04:"--fx:50%;--fy:68%", P05:"--fx:50%;--fy:66%", P06:"--fx:42%;--fy:68%", P07:"--fx:40%;--fy:72%"};
+const ICO_LIST = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 3h8l4 4v14H7z"/><path d="M10 11h6M10 15h6M10 19h3"/></svg>`;
+const ICO_CHAT = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h4"/></svg>`;
+const circ = (go, inner, name, no, i, cls = "") => `<button class="cir ${cls}" data-go="${go}" style="--i:${i}"><span class="ring"><span class="in">${inner}</span><span class="pgno">برگ ${faN(no)}</span></span><span class="nm">${esc(name)}</span></button>`;
+$("#toc").innerHTML = PRODUCTS.map((p, k) => circ(p.id, p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy" decoding="async" style="${FOCAL[p.id] || ""}">` : molSVG(p.mol), p.short, PG0 + k, k)).join("")
+  + circ("listPg", ICO_LIST, "لیست قیمت", listNo, PRODUCTS.length, "ico")
+  + circ("contactPg", ICO_CHAT, "تماس و سفارش", listNo + 2, PRODUCTS.length + 1, "ico");
 $("#fList").textContent = faN(listNo); $("#fTerms").textContent = faN(listNo + 1);
 
 /* ---------- ledger ---------- */
@@ -540,6 +568,8 @@ function activate(i){
   if (i === cur) return; const prev = cur; cur = i;
   $$(".tab").forEach((t, k) => t.classList.toggle("on", k === i));
   const pg = pages[i];
+  if (pg.dataset.pid){ const c = document.querySelector(`.cir[data-go="${pg.dataset.pid}"]`); if (c) c.classList.add("seen"); }
+  if (pg.id === "listPg" || pg.id === "contactPg"){ const c = document.querySelector(`.cir[data-go="${pg.id}"]`); if (c) c.classList.add("seen"); }
   if (!pg.classList.contains("on")){
     pg.classList.add("on");
     pg.querySelectorAll("[data-flow]").forEach((el, k) => flow(el, fa(+el.dataset.flow), .4 + k * .06));
