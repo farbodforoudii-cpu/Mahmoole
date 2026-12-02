@@ -136,6 +136,21 @@ body.dm .rh{top:clamp(34px,5vh,44px)}
 .bs{display:inline-flex;align-items:center;color:var(--ink2);border-bottom:1px solid var(--line);padding:4px 2px;min-height:40px}
 .bs:hover{color:var(--ink);border-color:var(--cream)}
 
+
+/* product photo in plate */
+.plate.has-ph:before{display:none}
+.plate .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 68%;transform:scale(1.06);transition:transform 1.6s cubic-bezier(.2,.8,.2,1)}
+.pg.on .plate .ph{transform:none}
+.plate.has-ph:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,13,8,.72),transparent 38%),linear-gradient(to bottom,rgba(20,13,8,.35),transparent 30%);pointer-events:none}
+.plate .cap,.plate .pl,.plate .demo-ph,.plate .mb.sm{z-index:2}
+.plate.has-ph .cap{color:var(--ink2)}
+.demo-ph{position:absolute;top:14px;left:14px;font-size:11px;color:var(--ink2);background:rgba(20,13,8,.45);border-radius:99px;padding:2px 10px}
+.mb{display:contents}
+.mb.sm{display:grid;place-items:center;position:absolute;top:14px;right:14px;width:92px;height:72px;border-radius:18px;background:rgba(30,20,12,.5);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line)}
+.mb.sm svg{position:static!important;width:84px!important;height:60px!important}
+.mb.sm .lb{font-size:15px}
+.plate.has-ph .pl{display:none}
+
 /* ledger */
 .ledger{margin-top:clamp(12px,2.2vh,20px);border-radius:28px;padding:clamp(8px,1.6vh,14px) clamp(16px,2.6vw,26px)}
 .lrow{display:flex;align-items:baseline;gap:10px;padding:clamp(6px,1.2vh,11px) 2px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:8px}
@@ -201,6 +216,8 @@ body.dm .rh{top:clamp(34px,5vh,44px)}
   .terms{grid-template-columns:minmax(0,1fr)}
   .toc-grid .lead{display:none}
   .seal{top:auto;bottom:9%;width:84px}
+  .mb.sm{display:none}
+  .plate .ph{object-position:50% 72%}
   .lrow .t small{display:none}
 }
 @media(max-height:740px) and (max-width:820px){.plate{height:19vh}.plate .cap{display:none}.use{display:none}.pricebox .big{font-size:40px}.vars b{font-size:30px}.pname{font-size:28px}.pricebox .lbl{display:none}.lrow{padding:5px 2px}.toc button{padding:5px 2px}}
@@ -240,31 +257,31 @@ const CONFIG = {
    photos: ["p01-bag.webp", ...] بعد از عکاسی
    قیمت‌های فعلی: بازار آنلاین ایران، ۴ آذر ۱۴۰۵ — قیمت فروشنده‌ها، نه قیمت ما */
 const PRODUCTS = [
-  { id:"P01", name:"پروتئین ایزوله سویا ۹۰٪", short:"ایزوله سویا", grade:"گرید گوشتی، خوراکی", brand:"Yuwang", origin:"چین",
+  { id:"P01", img:"img/p01.webp", name:"پروتئین ایزوله سویا ۹۰٪", short:"ایزوله سویا", grade:"گرید گوشتی، خوراکی", brand:"Yuwang", origin:"چین",
     ind:["meat"], use:"سوسیس و کالباس، همبرگر، ناگت", e:"—", mol:"peptide",
     variants:[{label:"", price:2900000, f:"پروتئین ≥ ۹۰٪ (ماده خشک)", cas:"9010-10-0"}],
     packKg:20, moqKg:500, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
-  { id:"P02", name:"صمغ گوار", short:"گوار", grade:"خوراکی", brand:"Abdul Kader", origin:"هند",
+  { id:"P02", img:"img/p02.webp", name:"صمغ گوار", short:"گوار", grade:"خوراکی", brand:"Abdul Kader", origin:"هند",
     ind:["sauce","dairy","beverage","bakery"], use:"سس، بستنی و لبنیات، نوشیدنی، نان", e:"E412", mol:"guar",
     variants:[{label:"", price:1030000, f:"گالاکتومانان", cas:"9000-30-0"}],
     packKg:25, moqKg:500, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
-  { id:"P03", name:"اسید سیتریک", short:"سیتریک", grade:"خوراکی", brand:"TTCA / Ensign", origin:"چین",
+  { id:"P03", img:"img/p03.webp", name:"اسید سیتریک", short:"سیتریک", grade:"خوراکی", brand:"TTCA / Ensign", origin:"چین",
     ind:["beverage","sauce","confect"], use:"نوشابه و آبمیوه، سس و کنسرو، پاستیل", e:"E330", mol:"citric",
     variants:[{label:"مونوهیدرات", price:470000, f:"C6H8O7·H2O", cas:"5949-29-1"},{label:"انیدروس", price:null, f:"C6H8O7", cas:"77-92-9"}],
     packKg:25, moqKg:1000, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
-  { id:"P04", name:"صمغ زانتان", short:"زانتان", grade:"خوراکی", brand:"Fufeng", origin:"چین",
+  { id:"P04", img:"img/p04.webp", name:"صمغ زانتان", short:"زانتان", grade:"خوراکی", brand:"Fufeng", origin:"چین",
     ind:["sauce","beverage","dairy"], use:"سس و مایونز، نوشیدنی، لبنیات", e:"E415", mol:"xanthan",
     variants:[{label:"", price:1720000, f:"پلی‌ساکارید تخمیری", cas:"11138-66-2"}],
     packKg:25, moqKg:250, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
-  { id:"P05", name:"اسید فسفریک ۸۵٪", short:"فسفریک", grade:"خوراکی", brand:"FIC / Wengfu", origin:"چین",
+  { id:"P05", img:"img/p05.webp", name:"اسید فسفریک ۸۵٪", short:"فسفریک", grade:"خوراکی", brand:"FIC / Wengfu", origin:"چین",
     ind:["beverage"], use:"نوشابه‌های کولا، تنظیم اسیدیته", e:"E338", mol:"phosphoric",
     variants:[{label:"", price:331000, f:"H3PO4", cas:"7664-38-2"}],
     packKg:35, moqKg:1050, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
-  { id:"P06", name:"دکستروز", short:"دکستروز", grade:"خوراکی", brand:"FIC", origin:"چین",
+  { id:"P06", img:"img/p06.webp", name:"دکستروز", short:"دکستروز", grade:"خوراکی", brand:"FIC", origin:"چین",
     ind:["confect","meat","beverage"], use:"شیرینی و بیسکویت، سوسیس و کالباس، نوشیدنی", e:"—", mol:"glucose",
     variants:[{label:"مونوهیدرات", price:null, f:"C6H12O6·H2O", cas:"5996-10-1"},{label:"انیدروس", price:null, f:"C6H12O6", cas:"50-99-7"}],
     packKg:25, moqKg:1000, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
-  { id:"P07", name:"اسید اسکوربیک (ویتامین ث)", short:"ویتامین ث", grade:"خوراکی", brand:"Luwei", origin:"چین",
+  { id:"P07", img:"img/p07.webp", name:"اسید اسکوربیک (ویتامین ث)", short:"ویتامین ث", grade:"خوراکی", brand:"Luwei", origin:"چین",
     ind:["meat","beverage","bakery"], use:"سوسیس و کالباس، آبمیوه، آرد و نان", e:"E300", mol:"ascorbic",
     variants:[{label:"", price:1430000, f:"C6H8O6", cas:"50-81-7"}],
     packKg:25, moqKg:250, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
@@ -472,7 +489,7 @@ $("#prods").innerHTML = PRODUCTS.map((p, k) => {
     <i class="wipe"></i>
     <div class="rh"><span>${esc(CONFIG.company)} • کاتالوگ ${monthY}</span><span>محصول ${faN(k + 1)} از ${faN(PRODUCTS.length)}</span></div>
     <div class="sheet"><div class="plate-grid">
-      <figure class="plate gl"><span class="pl">برگ ${faN(no)}</span><div class="draw" style="display:contents">${molSVG(p.mol)}</div><figcaption class="cap"><span class="ltr">${esc(cap)}</span></figcaption></figure>
+      <figure class="plate gl${p.img ? " has-ph" : ""}">${p.img ? `<img class="ph" src="${esc(p.img)}" alt="${esc(p.name)}" loading="${k ? "lazy" : "eager"}" decoding="async"><span class="demo-ph">تصویر نمایشی</span>` : ""}<span class="pl">برگ ${faN(no)}</span><div class="mb${p.img ? " sm" : ""}"><div class="draw" style="display:contents">${molSVG(p.mol)}</div></div><figcaption class="cap"><span class="ltr">${esc(cap)}</span></figcaption></figure>
       <div class="st">
         <h2 class="pname">${esc(p.name)}</h2>
         <p class="pmeta">${esc(p.grade)} • ${esc(p.brand)} • ${esc(p.origin)}</p>
