@@ -1,7 +1,12 @@
-const V='mahmoole-v35';
+const V='mahmoole-v36';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-180.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k.startsWith('mahmoole-')).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
+// Share from WhatsApp (Android): keep the shared text on this device only, never send it to the server.
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='POST'||!u.pathname.endsWith('/share-target'))return;
+e.respondWith((async()=>{let t='';try{const f=await e.request.formData();t=['title','text','url'].map(k=>f.get(k)).filter(Boolean).join('\n')}catch(_){}
+try{const c=await caches.open('share-inbox');await c.put(new URL('share-text',self.registration.scope).href,new Response(t))}catch(_){}
+return Response.redirect(new URL('./index.html?shared=1',self.registration.scope).href,303)})())});
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;
 const u=new URL(e.request.url);
 if(u.pathname.includes('/catalog/'))return; // the buyer catalog is a separate site: never served from this app's cache
