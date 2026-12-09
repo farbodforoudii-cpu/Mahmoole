@@ -1,0 +1,31 @@
+name: catalog
+# Publishes "our sell prices" that the owner set in the Mahmoole app into the public catalog.
+# The app writes them (with its publish token) to Supabase; this job reads the public copy every 15 minutes.
+# Only sell prices and product info travel this way — no buy prices, suppliers or customers.
+on:
+  schedule:
+    - cron: '*/15 3-19 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: data-writer
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read published prices
+        env:
+          SB_URL: https://paclucymaqgellnlctbv.supabase.co
+          SB_KEY: sb_publishable_5tvhIf4YfYyzz498pwvnDA_qLXUK_hG
+        run: |
+          curl -sf -X POST "$SB_URL/rest/v1/rpc/mh_catget" -H "apikey: $SB_KEY" -H "Authorization: Bearer $SB_KEY" -H "Content-Type: application/json" -d '{}' -o /tmp/cat.json || exit 0
+          python3 tools/pub_catalog.py /tmp/cat.json
+      - name: Commit
+        run: |
+          git config user.name "catalog-bot"
+          git config user.email "catalog-bot@users.noreply.github.com"
+          git add catalog/index.html
+          git diff --cached --quiet && exit 0
+          git commit -m "catalog prices"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push && break; sleep 5; done
