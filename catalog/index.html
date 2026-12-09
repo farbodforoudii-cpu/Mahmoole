@@ -30,7 +30,7 @@ a{color:inherit;text-decoration:none}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
 :focus-visible{outline:2px solid var(--cream);outline-offset:3px;border-radius:8px}
 .demo{position:fixed;left:50%;bottom:max(10px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:60;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:10.5px;line-height:1;color:var(--mute);background:rgba(26,18,11,.38);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:99px;padding:5px 10px;pointer-events:none}
-.demo:before{content:"";width:5px;height:5px;border-radius:50%;background:var(--amber);opacity:.8}
+.demo[hidden]{display:none!important}.demo:before{content:"";width:5px;height:5px;border-radius:50%;background:var(--amber);opacity:.8}
 .gl{background:rgba(48,33,21,.4);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,240,220,.14),0 40px 80px -40px rgba(10,6,3,.75)}
 
 .book{position:fixed;inset:0;z-index:1;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none}
@@ -56,7 +56,7 @@ a{color:inherit;text-decoration:none}
 .tab b{font-weight:400;min-width:12px;text-align:center}
 .tab span{opacity:0;transition:opacity .3s}
 .tab.on{background:var(--cream);color:var(--dark);border-color:var(--cream)}
-@media(min-width:821px){.tab.on{width:clamp(112px,13vw,150px)}.tab.on span{opacity:1}}
+@media(min-width:821px){.tab.on{width:clamp(112px,13vw,150px)}.tab.on span{opacity:1}.pg{padding-right:calc(clamp(112px,13vw,150px) + 28px)}}
 @media(hover:hover) and (min-width:821px){.tabs:hover .tab{width:clamp(112px,13vw,150px)}.tabs:hover .tab span{opacity:1}}
 
 /* cover */
@@ -371,7 +371,7 @@ a{color:inherit;text-decoration:none}
    تنظیمات — فقط همین بخش را ویرایش کنید
    ================================================================ */
 const CONFIG = {
-  demo: true,                        // ← وقتی قیمت‌ها قیمت فروش ما شد false کنید
+  demo: false,                        // ← وقتی قیمت‌ها قیمت فروش ما شد false کنید
   company: "شفا مهر پایا",
   tagline: "واردات و توزیع مواد اولیه صنایع غذایی",
   phone: "989128487234",             // ← واتساپ/پیامک: کد کشور + شماره، بدون + و صفر
@@ -409,23 +409,23 @@ const CONFIG = {
 const PRODUCTS = [
   { id:"P01", img:"img/p01.webp", name:"پروتئین ایزوله سویا ۹۰٪", short:"ایزوله سویا", grade:"گرید گوشتی، خوراکی", brand:"Yuwang", origin:"چین",
     ind:["meat"], use:"سوسیس و کالباس، همبرگر، ناگت", e:"—", mol:"peptide",
-    variants:[{label:"", price:2900000, f:"پروتئین ≥ ۹۰٪ (ماده خشک)", cas:"9010-10-0"}],
+    variants:[{label:"", price:null, f:"پروتئین ≥ ۹۰٪ (ماده خشک)", cas:"9010-10-0"}],
     packKg:20, moqKg:500, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
   { id:"P02", img:"img/p02.webp", name:"صمغ گوار", short:"گوار", grade:"خوراکی", brand:"Abdul Kader", origin:"هند",
     ind:["sauce","dairy","beverage","bakery"], use:"سس، بستنی و لبنیات، نوشیدنی، نان", e:"E412", mol:"guar",
-    variants:[{label:"", price:1030000, f:"گالاکتومانان", cas:"9000-30-0"}],
+    variants:[{label:"", price:null, f:"گالاکتومانان", cas:"9000-30-0"}],
     packKg:25, moqKg:500, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
   { id:"P03", img:"img/p03.webp", name:"اسید سیتریک", short:"سیتریک", grade:"خوراکی", brand:"TTCA / Ensign", origin:"چین",
     ind:["beverage","sauce","confect"], use:"نوشابه و آبمیوه، سس و کنسرو، پاستیل", e:"E330", mol:"citric",
-    variants:[{label:"مونوهیدرات", price:470000, f:"C6H8O7·H2O", cas:"5949-29-1"},{label:"انیدروس", price:null, f:"C6H8O7", cas:"77-92-9"}],
+    variants:[{label:"مونوهیدرات", price:null, f:"C6H8O7·H2O", cas:"5949-29-1"},{label:"انیدروس", price:null, f:"C6H8O7", cas:"77-92-9"}],
     packKg:25, moqKg:1000, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
   { id:"P04", img:"img/p04.webp", name:"صمغ زانتان", short:"زانتان", grade:"خوراکی", brand:"Fufeng", origin:"چین",
     ind:["sauce","beverage","dairy"], use:"سس و مایونز، نوشیدنی، لبنیات", e:"E415", mol:"xanthan",
-    variants:[{label:"", price:1720000, f:"پلی‌ساکارید تخمیری", cas:"11138-66-2"}],
+    variants:[{label:"", price:null, f:"پلی‌ساکارید تخمیری", cas:"11138-66-2"}],
     packKg:25, moqKg:250, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
   { id:"P05", img:"img/p05.webp", name:"اسید فسفریک ۸۵٪", short:"فسفریک", grade:"خوراکی", brand:"FIC / Wengfu", origin:"چین",
     ind:["beverage"], use:"نوشابه‌های کولا، تنظیم اسیدیته", e:"E338", mol:"phosphoric",
-    variants:[{label:"", price:331000, f:"H3PO4", cas:"7664-38-2"}],
+    variants:[{label:"", price:null, f:"H3PO4", cas:"7664-38-2"}],
     packKg:35, moqKg:1050, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
   { id:"P06", img:"img/p06.webp", name:"دکستروز", short:"دکستروز", grade:"خوراکی", brand:"FIC", origin:"چین",
     ind:["confect","meat","beverage"], use:"شیرینی و بیسکویت، سوسیس و کالباس، نوشیدنی", e:"—", mol:"glucose",
@@ -433,7 +433,7 @@ const PRODUCTS = [
     packKg:25, moqKg:1000, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
   { id:"P07", img:"img/p07.webp", name:"اسید اسکوربیک (ویتامین ث)", short:"ویتامین ث", grade:"خوراکی", brand:"Luwei", origin:"چین",
     ind:["meat","beverage","bakery"], use:"سوسیس و کالباس، آبمیوه، آرد و نان", e:"E300", mol:"ascorbic",
-    variants:[{label:"", price:1430000, f:"C6H8O6", cas:"50-81-7"}],
+    variants:[{label:"", price:null, f:"C6H8O6", cas:"50-81-7"}],
     packKg:25, moqKg:250, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
 ];
 /* خدمات — هر کدام تأیید نشده را show:false کنید */
@@ -680,7 +680,7 @@ $("#cvK").textContent = CONFIG.company;
 $("#cvY").textContent = monthY;
 $("#cvSub").textContent = CONFIG.tagline;
 if (to) $("#ded").innerHTML = `<div class="ded">تقدیم به<b>${esc(to)}</b></div>`;
-$("#cvMeta").innerHTML = [`<span><b>${faN(PRODUCTS.length)}</b> محصول</span>`, `<span>قیمت نقدی هر کیلو</span>`, `<span>${expired ? "قیمت‌ها منقضی شده" : `معتبر تا <b>${vuTxt}</b>`}</span>`].join("");
+$("#cvMeta").innerHTML = [`<span><b>${faN(PRODUCTS.length)}</b> محصول</span>`, `<span>قیمت نقدی هر کیلو</span>`, `<span>${(expired || !PRODUCTS.some(p => (p.variants||[]).some(v => v.price))) ? "قیمت روز با استعلام" : `معتبر تا <b>${vuTxt}</b>`}</span>`].join("");
 $("#about").textContent = `${CONFIG.company} واردکننده و توزیع‌کننده مواد اولیه صنایع غذایی است. هر محصول با مدارک بچ عرضه می‌شود و قیمت روز آن را در همین کاتالوگ می‌بینید.`;
 ["#rh1","#rh2","#rh3"].forEach(s => $(s).textContent = `${CONFIG.company} • کاتالوگ ${monthY}`);
 
