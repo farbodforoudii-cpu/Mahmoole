@@ -1,6 +1,6 @@
 name: catalog
 # Publishes "our sell prices" that the owner set in the Mahmoole app into the public catalog.
-# The app writes them (with its publish token) to Supabase; this job reads the public copy every 15 minutes.
+# The app writes them (with its publish token) to Supabase; this job reads the public copy on a best-effort schedule.
 # Only sell prices and product info travel this way — no buy prices, suppliers or customers.
 on:
   schedule:
@@ -11,6 +11,7 @@ permissions:
 concurrency: data-writer
 jobs:
   publish:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -19,7 +20,8 @@ jobs:
           SB_URL: https://paclucymaqgellnlctbv.supabase.co
           SB_KEY: sb_publishable_5tvhIf4YfYyzz498pwvnDA_qLXUK_hG
         run: |
-          curl -sf -X POST "$SB_URL/rest/v1/rpc/mh_catget" -H "apikey: $SB_KEY" -H "Authorization: Bearer $SB_KEY" -H "Content-Type: application/json" -d '{}' -o /tmp/cat.json || exit 0
+          set -euo pipefail
+          curl --fail --silent --show-error --max-time 20 --retry 2 -X POST "$SB_URL/rest/v1/rpc/mh_catget" -H "apikey: $SB_KEY" -H "Content-Type: application/json" -d '{}' -o /tmp/cat.json
           python3 tools/pub_catalog.py /tmp/cat.json
       - name: Commit
         run: |
@@ -28,4 +30,13 @@ jobs:
           git add catalog/index.html
           git diff --cached --quiet && exit 0
           git commit -m "catalog prices"
-          for i in 1 2 3; do git pull -q --rebase origin main && git push && break; sleep 5; done
+          for attempt in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git fetch origin main
+            # Refuse to replay the generated HTML over a newer catalog or publisher.
+            git diff --quiet HEAD^ FETCH_HEAD -- catalog tools/pub_catalog.py .github/workflows/catalog.yml || exit 1
+            git rebase FETCH_HEAD
+            sleep 5
+          done
+          echo "Could not publish the catalog" >&2
+          exit 1
