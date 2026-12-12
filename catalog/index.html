@@ -541,9 +541,60 @@ const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAl
 const fa = n => Math.round(n).toLocaleString("fa-IR");
 const faN = n => Number(n).toLocaleString("fa-IR", {maximumFractionDigits: 2});
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const jal = (d, o) => new Intl.DateTimeFormat("fa-IR-u-ca-persian", o).format(d);
+const jal = (d, o) => Number.isFinite(+d) ? new Intl.DateTimeFormat("fa-IR-u-ca-persian", {...o,timeZone:"Asia/Tehran"}).format(d) : "نامشخص";
 const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const now = new Date(), upd = new Date(CONFIG.updatedAt), vu = new Date(CONFIG.validUntil), expired = now > vu;
+let upd = new Date(CONFIG.updatedAt), vu = new Date(CONFIG.validUntil), expired = !Number.isFinite(+vu) || Date.now() >= +vu;
+let liveState = "pending", lastSnapshot = null, quoteRevision = 0;
+function normalizeSnapshot(payload, products, previous, now) {
+  const bad = reason => ({ok:false,reason});
+  const obj = x => x !== null && typeof x === "object" && !Array.isArray(x);
+  const only = (o,keys) => obj(o) && Object.keys(o).every(k => keys.includes(k));
+  const own = (o,k) => Object.prototype.hasOwnProperty.call(o,k);
+  const d = payload?.data;
+  if (!only(payload,["at","data"]) || !only(d,["pubAt","it","days"]) || !obj(d.it) ||
+      Object.keys(d.it).length !== products.length) return bad("invalid-payload");
+  const date = d.pubAt;
+  const iso = /^(\d{4}-\d\d-\d\d)T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d{1,3})?(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)$/;
+  if (typeof date !== "string" || !iso.test(date)) return bad("invalid-date");
+  const published = Date.parse(date);
+  const day = date.slice(0,10);
+  if (!Number.isFinite(published) || new Date(day).toISOString().slice(0,10) !== day ||
+      published > now + 300000) return bad("invalid-date");
+  const days = d.days;
+  if (!Number.isInteger(days) || days < 1 || days > 365) return bad("invalid-validity");
+  if (previous && published < previous.published) return bad("older-snapshot");
+  const iranOffset = 210 * 60000;
+  const end = Math.floor((published + iranOffset) / 86400000) * 86400000 + (days + 1) * 86400000 - iranOffset - 60000;
+  function price(value) {
+    if (value === null || value === "") return null;
+    if (typeof value === "string") {
+      value = value.replace(/[۰-۹]/g,c=>"۰۱۲۳۴۵۶۷۸۹".indexOf(c)).replace(/[٠-٩]/g,c=>"٠١٢٣٤٥٦٧٨٩".indexOf(c));
+      if (!/^(?:\d+|\d{1,3}(?:[,٬ ]\d{3})+)$/.test(value)) throw Error("price");
+      value = Number(value.replace(/[,٬ ]/g,""));
+    }
+    // Even a maximum quantity with VAT must be exact in JS.
+    if (!Number.isSafeInteger(value) || value < 0 || value > Math.floor(Number.MAX_SAFE_INTEGER/55000)) throw Error("price");
+    return value || null;
+  }
+  const prices = [];
+  try {
+    for (const p of products) {
+      const item = d.it[p.id];
+      if (!own(d.it,p.id) || !only(item,["v","brand","origin","moq","pack","st","eta"]) ||
+          !obj(item.v) || Object.keys(item.v).length !== p.variants.length) return bad("invalid-item");
+      for (const v of p.variants) {
+        if (!own(item.v,v.label)) return bad("missing-variant");
+        prices.push({id:p.id,label:v.label,price:price(item.v[v.label])});
+      }
+    }
+  } catch {return bad("invalid-price");}
+  if (previous && published === previous.published &&
+      (end !== previous.validUntil || JSON.stringify(prices) !== JSON.stringify(previous.prices))) return bad("conflicting-version");
+  return {ok:true,published,validUntil:end,prices};
+}
+
+// Keep public links independent of array order and translated display names.
+const variantKeys = new Map([["","standard"],["مونوهیدرات","monohydrate"],["انیدروس","anhydrous"]]);
 const qs = new URLSearchParams(location.search);
 const ref = (qs.get("r") || "").replace(/[^\w-]/g, "").slice(0, 20);
 const to = (qs.get("to") || "").replace(/[<>"'`]/g, "").trim().slice(0, 48);
@@ -594,12 +645,12 @@ const TR = (() => {
 })();
 
 const STATUS = {in:"موجود در انبار", incoming:"پیش‌فروش از محموله", out:"تمام شده"};
-const priceOf = v => (!expired && v.price) ? v.price : null;
+const priceOf = v => (Number.isFinite(+vu) && Date.now() < +vu && v.price) ? v.price : null;
 const qtyTxt = kg => kg >= 1000 ? `${faN(kg / 1000)} تن` : `${faN(kg)} کیلو`;
 const vName = (p, v) => v.label ? `${p.name} ${v.label}` : p.name;
-const monthY = jal(upd, {month:"long", year:"numeric"});
-const vuTxt = jal(vu, {day:"numeric", month:"long"});
-const updTxt = jal(upd, {day:"numeric", month:"long", year:"numeric"});
+let monthY = jal(upd, {month:"long", year:"numeric"});
+let vuTxt = jal(vu, {day:"numeric", month:"long"});
+let updTxt = jal(upd, {day:"numeric", month:"long", year:"numeric"});
 
 function flow(el, n, base = 0){
   const t = fa(n); if (el._t === t) return; el._t = t; el.classList.add("fl");
@@ -680,7 +731,11 @@ $("#cvK").textContent = CONFIG.company;
 $("#cvY").textContent = monthY;
 $("#cvSub").textContent = CONFIG.tagline;
 if (to) $("#ded").innerHTML = `<div class="ded">تقدیم به<b>${esc(to)}</b></div>`;
+function renderCover(){
 $("#cvMeta").innerHTML = [`<span><b>${faN(PRODUCTS.length)}</b> محصول</span>`, `<span>قیمت نقدی هر کیلو</span>`, `<span>${(expired || !PRODUCTS.some(p => (p.variants||[]).some(v => v.price))) ? "قیمت روز با استعلام" : `معتبر تا <b>${vuTxt}</b>`}</span>`].join("");
+if(liveState !== "live" && !expired) $("#cvMeta").insertAdjacentHTML("beforeend", "<span>آخرین نسخه موجود</span>");
+}
+renderCover();
 $("#about").textContent = `${CONFIG.company} واردکننده و توزیع‌کننده مواد اولیه صنایع غذایی است. هر محصول با مدارک بچ عرضه می‌شود و قیمت روز آن را در همین کاتالوگ می‌بینید.`;
 ["#rh1","#rh2","#rh3"].forEach(s => $(s).textContent = `${CONFIG.company} • کاتالوگ ${monthY}`);
 
@@ -727,7 +782,7 @@ function renderP(pid, first){
   if (cash){
     if (!pl.querySelector(".pnum")) pl.innerHTML = `<span class="pnum num"></span><span class="pu">تومان <small>/ هر کیلو</small></span>`;
     const el = pl.querySelector(".pnum"); el.dataset.flow = cash;
-    if (box.closest(".pg").classList.contains("on")) flow(el, cash, 0);
+    if (box.closest(".pg").classList.contains("on")) flow(el, cash, 0); else { el.textContent=fa(cash); el._t=null; }
   } else pl.innerHTML = `<span class="pask">قیمت روز: استعلام</span>`;
   box.querySelector(".pnote").textContent = cash ? `نقد • بدون ارزش افزوده • معتبر تا ${vuTxt}` : "قیمت روز را در یک پیام برایتان می‌فرستیم.";
   box.querySelector(".q").textContent = qtyTxt(s.q);
@@ -741,7 +796,7 @@ PRODUCTS.forEach(p => renderP(p.id, true));
 const bump = b => {
   const pid = b.closest(".pinfo").dataset.pid, p = PRODUCTS.find(x => x.id === pid), s = SEL[pid], up = b.classList.contains("qp");
   const st = Math.ceil(stepOf(up ? s.q : s.q - 1) / p.packKg) * p.packKg;
-  const nq = up ? Math.min(50000, s.q + st) : Math.max(p.moqKg, s.q - st);
+  const nq = up ? Math.min(Math.floor(50000 / p.packKg) * p.packKg, s.q + st) : Math.max(p.moqKg, s.q - st);
   if (nq !== s.q){ s.q = nq; renderP(pid); clearTimeout(bump[pid]); bump[pid] = setTimeout(() => TR.ev("qty", [pid, s.q]), 1500); }
 };
 let hold = null;
@@ -798,8 +853,16 @@ $("#fList").textContent = faN(listNo); $("#fTerms").textContent = faN(listNo + 1
 
 /* ---------- ledger ---------- */
 const rows = []; PRODUCTS.forEach(p => p.variants.forEach(v => rows.push({p, v})));
-$("#ledger").innerHTML = rows.map(({p, v}) => { const x = priceOf(v); return `<div class="lrow" data-go="${p.id}" role="link" tabindex="0"><span class="t">${esc(vName(p, v))}<small>${esc(p.brand)}</small></span><span class="dl"></span>${x ? `<span class="pp num" data-flow="${x}"></span>` : `<span class="pp ask">استعلام</span>`}</div>`; }).join("");
-$("#stamp").innerHTML = `<span>تومان • هر کیلو • نقد • بدون ارزش افزوده</span><span>تاریخ: ${updTxt} • معتبر تا ${vuTxt}</span>`;
+function renderLedger(){
+$("#ledger").innerHTML = rows.map(({p, v}) => { const x = priceOf(v); return `<div class="lrow" data-go="${p.id}" data-variant="${variantKeys.get(v.label)}" role="link" tabindex="0"><span class="t">${esc(vName(p, v))}<small>${esc(p.brand)}</small></span><span class="dl"></span>${x ? `<span class="pp num" data-flow="${x}">${fa(x)}</span>` : `<span class="pp ask">استعلام</span>`}</div>`; }).join("");
+if ($("#listPg").classList.contains("on")) $("#ledger").querySelectorAll("[data-flow]").forEach(el => flow(el,+el.dataset.flow));
+}
+renderLedger();
+function renderStamp(){
+  const status = liveState === "live" ? "به‌روزرسانی آنلاین" : liveState === "pending" ? "در حال بررسی آنلاین • نسخه ذخیره‌شده" : "ارتباط یا داده نامعتبر • نسخه آخر";
+  $("#stamp").innerHTML = `<span>تومان • هر کیلو • نقد • بدون ارزش افزوده</span><span>${status} • ${updTxt}، ${jal(upd,{hour:"2-digit",minute:"2-digit",hourCycle:"h23"})} تهران • ${expired ? "منقضی؛ استعلام" : "معتبر تا "+vuTxt}</span>`;
+}
+renderStamp();
 $("#sealD").textContent = jal(upd, {day:"numeric", month:"long"});
 
 /* ---------- terms: story deck ---------- */
@@ -917,7 +980,9 @@ const goto = i => pages[Math.max(0, Math.min(pages.length - 1, i))].scrollIntoVi
 $("#tabs").addEventListener("click", e => { const t = e.target.closest(".tab"); if (t) goto(+t.dataset.i); });
 document.addEventListener("click", e => {
   const g = e.target.closest("[data-go]"); if (!g) return; TR.ev("go", [g.closest(".cir") ? "toc" : g.closest(".lrow") ? "list" : "x", g.dataset.go]);
-  const id = g.dataset.go, el = document.getElementById(id) || $(`[data-pid="${id}"]`); if (el) goto(pages.indexOf(el));
+  const id = g.dataset.go, el = document.getElementById(id) || $("[data-pid='"+id+"']");
+  if (el && SEL[id] && g.hasAttribute("data-variant")) selectVariant(id,g.dataset.variant);
+  if (el) goto(pages.indexOf(el));
 });
 addEventListener("keydown", e => {
   if ($("#pfv").classList.contains("on")){ if (e.key === "Escape") $("#pfv").classList.remove("on"); return; }
@@ -935,9 +1000,27 @@ const OPTS = [["pf","پیش‌فاکتور PDF","همین حالا، با شما
 const company = () => (($("#rqCo").value || "").replace(/[<>"'`]/g, "").trim().slice(0, 48)) || to;
 try { const sv = localStorage.getItem("cat.co"); if (sv) $("#rqCo").value = sv; else if (to) $("#rqCo").value = to; } catch(_){ if (to) $("#rqCo").value = to; }
 $("#rqCo").addEventListener("input", () => { try { localStorage.setItem("cat.co", $("#rqCo").value.trim()); } catch(_){} });
+function selectVariant(pid,key){
+  const p = PRODUCTS.find(x=>x.id===pid), s = SEL[pid];
+  if (!p || !s) return;
+  const index = p.variants.findIndex(v => variantKeys.get(v.label) === key);
+  if (index < 0) return;
+  s.v=index;
+  const box=$('.pinfo[data-pid="'+pid+'"]');
+  box.querySelectorAll("[data-v]").forEach(x=>x.setAttribute("aria-checked",Number(x.dataset.v)===index));
+  renderP(pid);
+}
+const linkedProduct = PRODUCTS.find(p => p.id === qs.get("product"));
+if (linkedProduct) {
+  const key = qs.get("variant");
+  if (!key || linkedProduct.variants.some(v => variantKeys.get(v.label) === key)) {
+    if (key) selectVariant(linkedProduct.id,key);
+    document.querySelector('.pg[data-pid="'+linkedProduct.id+'"]').scrollIntoView({behavior:"instant"});
+  }
+}
 function quoteOf(pid){
   const p = PRODUCTS.find(x => x.id === pid); if (!p) return null;
-  const s = SEL[pid], v = p.variants[s.v], u = unitOf(p, s), sub = u ? u * s.q : null, vat = u ? Math.round(sub * CONFIG.vat) : null;
+  const s = {...SEL[pid]}, v = p.variants[s.v], u = unitOf(p, s), sub = u ? u * s.q : null, vat = u ? Math.round(sub * CONFIG.vat) : null;
   return {p, s, v, u, sub, vat, total: u ? sub + vat : null, bags: bagsOf(p, s.q)};
 }
 function openReq(pid){
@@ -978,6 +1061,8 @@ function toast(t){ const el = $("#toast"); el.textContent = t; el.classList.add(
 async function send(ch, pid, kind, pfNo){
   const msg = buildMsg(pid, kind, pfNo), enc = encodeURIComponent(msg), Q = quoteOf(pid);
   TR.ev("send", {ch, kind, pid: pid || "", q: Q ? Q.s.q : 0, tot: Q && Q.total || 0, pf: pfNo || "", co: company()}); await TR.flush();
+  if (kind === "order" && pfNo && (!validPF() || PF.no !== pfNo)) return;
+  if (msg !== buildMsg(pid,kind,pfNo)) { toast("اطلاعات تغییر کرد، دوباره بررسی کنید"); return; }
   if (ch === "wa") location.href = `https://wa.me/${CONFIG.phone}?text=${enc}`;
   else if (ch === "sms") location.href = `sms:+${CONFIG.phone}?body=${enc}`;
   else if (ch === "tel") location.href = `tel:+${CONFIG.phone}`;
@@ -1092,34 +1177,100 @@ async function pdfOf(cv){
   return new Blob(parts, {type: "application/pdf"});
 }
 let PF = null;
+function validPF(){ const s=PF && SEL[PF.pid]; return !!(PF && s && PF.pid===req.pid && PF.revision===quoteRevision && Date.now()<+vu && ["v","q","m"].every(k=>s[k]===PF.selection[k])); }
 async function makePF(){
-  const Q = quoteOf(req.pid); if (!Q) return;
+  const revision = quoteRevision, pid = req.pid;
+  const Q = quoteOf(pid); if (!Q) return;
   if (!Q.u){ send("wa", req.pid, "quote"); return; }
   toast("پیش‌فاکتور در حال آماده شدن…");
   try { await Promise.all([document.fonts.load("400 30px Vz"), document.fonts.load("700 30px Vz")]); } catch(_){}
+  const stillCurrent = () => revision === quoteRevision && req.pid === pid && Date.now() < +vu && SEL[pid].v === Q.s.v && SEL[pid].q === Q.s.q && SEL[pid].m === Q.s.m;
+  if (!stillCurrent()) {toast("قیمت یا سفارش تغییر کرد؛ دوباره پیش‌فاکتور بگیرید");return;}
   const no = pfNumber(), cv = drawPF(Q, no), blob = await pdfOf(cv);
-  PF = {no, blob, file: new File([blob], `Proforma-${no}.pdf`, {type: "application/pdf"})};
+  if (!stillCurrent()) {toast("قیمت یا سفارش تغییر کرد؛ دوباره پیش‌فاکتور بگیرید");return;}
+  PF = {no, blob, revision, pid, selection:{...Q.s}, file: new File([blob], `Proforma-${no}.pdf`, {type: "application/pdf"})};
   TR.ev("pf", {no, pid: req.pid, v: Q.s.v, q: Q.s.q, m: Q.s.m, tot: Q.total, co: company()});
   $("#pfImg").src = cv.toDataURL("image/jpeg", .82); $("#pfNo").textContent = no;
   $("#toast").classList.remove("on"); $("#pfv").classList.add("on"); setTimeout(() => $("#pfSave").focus({preventScroll:true}), 80);
 }
 $("#pfSave").addEventListener("click", async () => {
-  if (!PF) return; TR.ev("pfsave", PF.no);
+  if (!validPF()) {toast("پیش‌فاکتور دیگر معتبر نیست");return;} TR.ev("pfsave", PF.no);
   try { if (navigator.canShare && navigator.canShare({files: [PF.file]})){ await navigator.share({files: [PF.file], title: `پیش‌فاکتور ${PF.no}`}); return; } } catch(e){ if (e && e.name === "AbortError") return; }
+  if (!validPF()) return;
   const a = document.createElement("a"); a.href = URL.createObjectURL(PF.blob); a.download = PF.file.name; document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 5000); toast("فایل PDF ذخیره شد");
 });
-$("#pfOk").addEventListener("click", () => send("wa", req.pid, "order", PF && PF.no));
+$("#pfOk").addEventListener("click", () => { if (!validPF()) {toast("پیش‌فاکتور دیگر معتبر نیست");return;} send("wa", req.pid, "order", PF.no); });
 $("#pfX").addEventListener("click", () => $("#pfv").classList.remove("on"));
 
 /* share & print */
 $("#share").addEventListener("click", async () => { TR.ev("share");
   const u = new URL(location.href); u.searchParams.delete("r");
+  u.searchParams.delete("to");
+  u.searchParams.delete("product");
+  u.searchParams.delete("variant");
+  const pid = pages[cur]?.dataset.pid, product = PRODUCTS.find(p => p.id === pid);
+  if (product) {
+    u.searchParams.set("product",pid);
+    u.searchParams.set("variant",variantKeys.get(product.variants[SEL[pid].v].label));
+  }
   const data = {title: `کاتالوگ ${CONFIG.company}`, text: `کاتالوگ و لیست قیمت ${CONFIG.company}`, url: u.toString()};
   try { if (navigator.share){ await navigator.share(data); return; } } catch(_){ return; }
   toast(await copy(data.url) ? "لینک کاتالوگ کپی شد" : "لینک را از نوار آدرس کپی کنید");
 });
 $("#print").addEventListener("click", () => { TR.ev("print"); try { window.print(); } catch(_){ toast("چاپ در این نما در دسترس نیست"); } });
+/* Live price synchronization. The inline snapshot is the offline fallback. */
+function refreshPriceViews(changed){
+  const wasExpired = expired;
+  expired = !Number.isFinite(+vu) || Date.now() >= +vu;
+  if (changed || expired !== wasExpired){
+    quoteRevision++;
+    PF = null;
+    $("#pfv").classList.remove("on");
+    $("#pfImg").removeAttribute("src");
+    if ($("#rq").classList.contains("on")) { closeReq(); toast("قیمت‌ها تغییر کردند؛ سفارش را دوباره بررسی کنید"); }
+    monthY = jal(upd,{month:"long",year:"numeric"});
+    vuTxt = jal(vu,{day:"numeric",month:"long"});
+    updTxt = jal(upd,{day:"numeric",month:"long",year:"numeric"});
+    $("#cvY").textContent=monthY;
+    ["#rh1","#rh2","#rh3"].forEach(s=>$(s).textContent=CONFIG.company+" • کاتالوگ "+monthY);
+    $$(".pg[data-pid] .rh span:first-child").forEach(el=>el.textContent=CONFIG.company+" • کاتالوگ "+monthY);
+    $("#sealD").textContent=jal(upd,{day:"numeric",month:"long"});
+    const terms=$("#stack .card[data-i='1'] .cd");
+    if(terms) terms.textContent=expired?"این قیمت‌ها منقضی شده؛ قیمت روز را بخواهید.":"تا "+vuTxt+"؛ پس از آن قیمت روز اعلام می‌شود.";
+    PRODUCTS.forEach(p=>renderP(p.id,true));
+    renderLedger();
+  }
+  renderCover();
+  renderStamp();
+}
+let fetchingPrices=false;
+async function refreshPrices(){
+  if(fetchingPrices || document.visibilityState==="hidden") return;
+  fetchingPrices=true;
+  const ctl=new AbortController(), timer=setTimeout(()=>ctl.abort(),8000);
+  try{
+    const response=await fetch("https://paclucymaqgellnlctbv.supabase.co/rest/v1/rpc/mh_catget",{method:"POST",headers:{"apikey":"sb_publishable_5tvhIf4YfYyzz498pwvnDA_qLXUK_hG","Content-Type":"application/json"},body:"{}",cache:"no-store",signal:ctl.signal});
+    if(!response.ok) throw Error("http");
+    const next=normalizeSnapshot(await response.json(),PRODUCTS,lastSnapshot,Date.now());
+    if(!next.ok || next.published < +upd) throw Error("snapshot");
+    const changed=next.published!==+upd || next.validUntil!==+vu || next.prices.some(x=>PRODUCTS.find(p=>p.id===x.id).variants.find(v=>v.label===x.label).price!==x.price);
+    if (next.published === +upd && changed) throw Error("conflicting version");
+    for(const x of next.prices) PRODUCTS.find(p=>p.id===x.id).variants.find(v=>v.label===x.label).price=x.price;
+    upd=new Date(next.published);vu=new Date(next.validUntil);lastSnapshot=next;liveState="live";
+    refreshPriceViews(changed);
+  }catch(_){liveState="fallback";refreshPriceViews(false);}
+  finally{clearTimeout(timer);fetchingPrices=false;}
+}
+refreshPriceViews(false);
+refreshPrices();
+setInterval(refreshPrices,45000);
+setInterval(()=>{if(expired!== (!Number.isFinite(+vu)||Date.now()>=+vu))refreshPriceViews(false);},1000);
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){refreshPriceViews(false);refreshPrices();}});
+window.addEventListener("online",refreshPrices);
+window.addEventListener("pageshow",e=>{ if(e.persisted){refreshPriceViews(false);refreshPrices();} });
+window.addEventListener("beforeprint",()=>{refreshPriceViews(false); $$(".pg [data-flow]").forEach(el=>{el.textContent=fa(+el.dataset.flow);el._t=null;});});
+
 }
 </script>
 </body>
