@@ -379,8 +379,8 @@ const CONFIG = {
   bale: "",                           // ← نام کاربری بله بدون @ (خالی = دکمه بله نمایش داده نمی‌شود)
   warehouse: "تهران",
   vat: 0.10,
-  updatedAt: "2026-11-25T12:00:00+03:30",
-  validUntil: "2026-12-08T23:59:00+03:30",
+  updatedAt: "2026-12-12T13:34:00+03:30",
+  validUntil: "2026-12-19T23:59:00+03:30",
   replyHours: 4,
   shipStart: "2026-11-20T00:00:00+03:30", // ← تاریخ حرکت محموله (برای نوار رسیدن)
   shipEta: "2027-02-04T00:00:00+03:30",   // ← تاریخ تقریبی رسیدن (حدود ۱۵ بهمن)
@@ -405,35 +405,35 @@ const CONFIG = {
 };
 /* price: تومان/کیلو، نقد، بدون ارزش افزوده • null = استعلام • prev = قیمت هفته قبل (اختیاری)
    photos: ["p01-bag.webp", ...] بعد از عکاسی
-   قیمت‌های فعلی: بازار آنلاین ایران، ۴ آذر ۱۴۰۵ — قیمت فروشنده‌ها، نه قیمت ما */
+   قیمت‌های فعلی: قیمت فروش ما از اپ محموله */
 const PRODUCTS = [
   { id:"P01", img:"img/p01.webp", name:"پروتئین ایزوله سویا ۹۰٪", short:"ایزوله سویا", grade:"گرید گوشتی، خوراکی", brand:"Yuwang", origin:"چین",
     ind:["meat"], use:"سوسیس و کالباس، همبرگر، ناگت", e:"—", mol:"peptide",
-    variants:[{label:"", price:null, f:"پروتئین ≥ ۹۰٪ (ماده خشک)", cas:"9010-10-0"}],
-    packKg:20, moqKg:500, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
+    variants:[{label:"", price:2400000, f:"پروتئین ≥ ۹۰٪ (ماده خشک)", cas:"9010-10-0"}],
+    packKg:20, moqKg:500, status:"in", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
   { id:"P02", img:"img/p02.webp", name:"صمغ گوار", short:"گوار", grade:"خوراکی", brand:"Abdul Kader", origin:"هند",
     ind:["sauce","dairy","beverage","bakery"], use:"سس، بستنی و لبنیات، نوشیدنی، نان", e:"E412", mol:"guar",
-    variants:[{label:"", price:null, f:"گالاکتومانان", cas:"9000-30-0"}],
+    variants:[{label:"", price:740000, f:"گالاکتومانان", cas:"9000-30-0"}],
     packKg:25, moqKg:500, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
   { id:"P03", img:"img/p03.webp", name:"اسید سیتریک", short:"سیتریک", grade:"خوراکی", brand:"TTCA / Ensign", origin:"چین",
     ind:["beverage","sauce","confect"], use:"نوشابه و آبمیوه، سس و کنسرو، پاستیل", e:"E330", mol:"citric",
-    variants:[{label:"مونوهیدرات", price:null, f:"C6H8O7·H2O", cas:"5949-29-1"},{label:"انیدروس", price:null, f:"C6H8O7", cas:"77-92-9"}],
-    packKg:25, moqKg:1000, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
+    variants:[{label:"مونوهیدرات", price:500000, f:"C6H8O7·H2O", cas:"5949-29-1"},{label:"انیدروس", price:645000, f:"C6H8O7", cas:"77-92-9"}],
+    packKg:25, moqKg:1000, status:"in", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
   { id:"P04", img:"img/p04.webp", name:"صمغ زانتان", short:"زانتان", grade:"خوراکی", brand:"Fufeng", origin:"چین",
     ind:["sauce","beverage","dairy"], use:"سس و مایونز، نوشیدنی، لبنیات", e:"E415", mol:"xanthan",
-    variants:[{label:"", price:null, f:"پلی‌ساکارید تخمیری", cas:"11138-66-2"}],
+    variants:[{label:"", price:1390000, f:"پلی‌ساکارید تخمیری", cas:"11138-66-2"}],
     packKg:25, moqKg:250, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
   { id:"P05", img:"img/p05.webp", name:"اسید فسفریک ۸۵٪", short:"فسفریک", grade:"خوراکی", brand:"FIC / Wengfu", origin:"چین",
     ind:["beverage"], use:"نوشابه‌های کولا، تنظیم اسیدیته", e:"E338", mol:"phosphoric",
-    variants:[{label:"", price:null, f:"H3PO4", cas:"7664-38-2"}],
+    variants:[{label:"", price:830000, f:"H3PO4", cas:"7664-38-2"}],
     packKg:35, moqKg:1050, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
   { id:"P06", img:"img/p06.webp", name:"دکستروز", short:"دکستروز", grade:"خوراکی", brand:"FIC", origin:"چین",
     ind:["confect","meat","beverage"], use:"شیرینی و بیسکویت، سوسیس و کالباس، نوشیدنی", e:"—", mol:"glucose",
-    variants:[{label:"مونوهیدرات", price:null, f:"C6H12O6·H2O", cas:"5996-10-1"},{label:"انیدروس", price:null, f:"C6H12O6", cas:"50-99-7"}],
+    variants:[{label:"مونوهیدرات", price:365000, f:"C6H12O6·H2O", cas:"5996-10-1"},{label:"انیدروس", price:425000, f:"C6H12O6", cas:"50-99-7"}],
     packKg:25, moqKg:1000, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
   { id:"P07", img:"img/p07.webp", name:"اسید اسکوربیک (ویتامین ث)", short:"ویتامین ث", grade:"خوراکی", brand:"Luwei", origin:"چین",
     ind:["meat","beverage","bakery"], use:"سوسیس و کالباس، آبمیوه، آرد و نان", e:"E300", mol:"ascorbic",
-    variants:[{label:"", price:null, f:"C6H8O6", cas:"50-81-7"}],
+    variants:[{label:"", price:1340000, f:"C6H8O6", cas:"50-81-7"}],
     packKg:25, moqKg:250, status:"incoming", eta:"بهمن ۱۴۰۵", docs:["COA","TDS"] },
 ];
 /* خدمات — هر کدام تأیید نشده را show:false کنید */
