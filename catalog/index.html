@@ -135,9 +135,8 @@ a{color:inherit;text-decoration:none}
 .vsel{display:inline-flex;gap:4px;padding:3px;border-radius:99px;background:var(--pill);border:1px solid var(--line);margin-bottom:10px}
 .vsel button{border-radius:99px;padding:4px 14px;min-height:34px;font-size:13px;color:var(--mute);transition:background .3s,color .3s}
 .vsel button[aria-checked=true]{background:var(--cream);color:var(--dark);font-weight:700}
-.pline{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.pnum{font-size:clamp(42px,5.6vw,60px);line-height:1.04;font-weight:400;letter-spacing:-.035em}
-.pnum .g+.g{margin-left:.14em}
+.pline{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.pnum{font-size:clamp(34px,5vw,52px);line-height:1.12;font-weight:400;letter-spacing:-.025em}
 .pu{font-size:15px;color:var(--ink2)}.pu small{color:var(--mute);font-size:13px}
 .pask{font-size:clamp(26px,4vw,36px);color:var(--amber)}
 .pnote{font-size:12.5px;color:var(--mute);margin-top:4px}
@@ -198,7 +197,7 @@ a{color:inherit;text-decoration:none}
 .lrow .t{font-size:clamp(14.5px,1.8vw,16.5px)}
 .lrow .t small{color:var(--mute);font-size:12px;margin-right:6px;white-space:nowrap}
 .lrow .dl{flex:1;border-bottom:1px dotted var(--line);transform:translateY(-5px)}
-.lrow .pp{font-size:clamp(16px,2vw,19px);flex:none;min-width:5.15em;justify-content:flex-end}
+.lrow .pp{font-size:clamp(16px,2vw,19px);flex:none;min-width:5.15em;text-align:right}
 .lrow .pp.ask{display:inline-flex;direction:rtl}
 .pg.cover,.pg.contact{padding-left:clamp(48px,8vw,120px)}
 .lrow .pp.ask{color:var(--amber);font-size:15px}
@@ -329,8 +328,7 @@ a{color:inherit;text-decoration:none}
 .toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);background:var(--cream);color:var(--dark);padding:9px 18px;border-radius:99px;font-size:14px;opacity:0;transition:.25s;z-index:70;pointer-events:none}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
-.fl{direction:ltr;unicode-bidi:isolate;display:inline-flex;white-space:nowrap}
-.fl .g{display:inline-flex}.fl .g+.g{margin-left:.2em}
+.fl{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:-.025em;word-spacing:0}
 .fl i{font-style:normal;display:inline-block}
 .tick{animation:tick .35s cubic-bezier(.2,.8,.2,1)}
 @keyframes tick{from{opacity:.25;transform:translateY(4px)}}
@@ -351,7 +349,7 @@ a{color:inherit;text-decoration:none}
   .plate .ph{object-position:50% 88%}
   .lrow .t small{display:none}
 }
-@media(max-height:740px) and (max-width:820px){.plate{width:min(100%,calc(23svh * 4 / 3))}.plate .cap{display:none}.pnum{font-size:38px}.pname{font-size:26px}.pmeta{font-size:13px}.price{margin-top:8px}.calc{margin-top:10px}.calc .cell{padding:8px 14px 7px}.tot{padding:8px 14px 9px}.slide{margin-top:12px;height:54px}.slide .knob{width:44px;height:44px}.lrow{padding:5px 2px}.toc button{padding:5px 2px}}
+@media(max-height:740px) and (max-width:820px){.plate{width:min(100%,calc(23svh * 4 / 3))}.plate .cap{display:none}.pnum{font-size:clamp(30px,8.5vw,36px)}.pname{font-size:26px}.pmeta{font-size:13px}.price{margin-top:8px}.calc{margin-top:10px}.calc .cell{padding:8px 14px 7px}.tot{padding:8px 14px 9px}.slide{margin-top:12px;height:54px}.slide .knob{width:44px;height:44px}.lrow{padding:5px 2px}.toc button{padding:5px 2px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.st>*{opacity:1;transform:none}.cir{opacity:1;transform:none;filter:none}.draw .bd{stroke-dashoffset:0}.draw .lb{opacity:1}.frame i{clip-path:none!important}.folio{opacity:.05;transform:none}.ci svg *{stroke-dashoffset:0}}
 @media print{
   html,body{background:#fff;color:#1A120B;overflow:visible;height:auto}.bgimg{display:none}.book{position:static;overflow:visible;height:auto}
@@ -657,8 +655,8 @@ let updTxt = jal(upd, {day:"numeric", month:"long", year:"numeric"});
 
 function flow(el, n, base = 0){
   const t = irr(n); if (el._t === t) return; el._t = t; el.classList.add("fl");
-  let i = 0;
-  el.innerHTML = t.split("٬").map(g => `<span class="g">${RM ? g : [...g].map(c => `<i class="r" style="--d:${(base + (i++) * .04).toFixed(3)}s">${c}</i>`).join("")}</span>`).join("<span aria-hidden=\"true\">٬</span>");
+  // Keep the entire formatted amount in a single typographic run.
+  el.innerHTML = RM ? t : `<i class="r" style="--d:${base.toFixed(3)}s">${t}</i>`;
 }
 
 function ring(cx, cy, r, rot, oIdx){
@@ -748,7 +746,7 @@ const SEL = {};
 const stepOf = q => q < 1000 ? 100 : q < 5000 ? 500 : 1000;
 const bagsOf = (p, q) => Math.ceil(q / p.packKg);
 const unitOf = (p, s) => { const b = priceOf(p.variants[s.v]); if (!b) return null; const c = CONFIG.cheque; return s.m && c ? Math.round(b * (1 + c.monthlyPct / 100 * s.m) / 1000) * 1000 : b; };
-const grp = n => `<span class="fl">${irr(n).split("٬").map(g => `<span class="g">${g}</span>`).join("<span>٬</span>")}</span>`;
+const grp = n => `<span class="fl">${irr(n)}</span>`;
 const ARROW = `<svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>`;
 $("#prods").innerHTML = PRODUCTS.map((p, k) => {
   const vi = p.variants.findIndex(v => priceOf(v));
