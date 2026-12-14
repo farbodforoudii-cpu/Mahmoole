@@ -539,6 +539,9 @@ const INDUSTRIES = [["all","همه"],["meat","گوشتی"],["dairy","لبنی"],
 "use strict";
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const fa = n => Math.round(n).toLocaleString("fa-IR");
+// API and saved snapshots are in toman. Only presentation is in rial.
+const rial = n => BigInt(Math.round(n)) * 10n;
+const irr = n => rial(n).toLocaleString("fa-IR");
 const faN = n => Number(n).toLocaleString("fa-IR", {maximumFractionDigits: 2});
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const jal = (d, o) => Number.isFinite(+d) ? new Intl.DateTimeFormat("fa-IR-u-ca-persian", {...o,timeZone:"Asia/Tehran"}).format(d) : "نامشخص";
@@ -653,9 +656,9 @@ let vuTxt = jal(vu, {day:"numeric", month:"long"});
 let updTxt = jal(upd, {day:"numeric", month:"long", year:"numeric"});
 
 function flow(el, n, base = 0){
-  const t = fa(n); if (el._t === t) return; el._t = t; el.classList.add("fl");
+  const t = irr(n); if (el._t === t) return; el._t = t; el.classList.add("fl");
   let i = 0;
-  el.innerHTML = t.split("٬").map(g => `<span class="g">${RM ? g : [...g].map(c => `<i class="r" style="--d:${(base + (i++) * .04).toFixed(3)}s">${c}</i>`).join("")}</span>`).join("");
+  el.innerHTML = t.split("٬").map(g => `<span class="g">${RM ? g : [...g].map(c => `<i class="r" style="--d:${(base + (i++) * .04).toFixed(3)}s">${c}</i>`).join("")}</span>`).join("<span aria-hidden=\"true\">٬</span>");
 }
 
 function ring(cx, cy, r, rot, oIdx){
@@ -745,7 +748,7 @@ const SEL = {};
 const stepOf = q => q < 1000 ? 100 : q < 5000 ? 500 : 1000;
 const bagsOf = (p, q) => Math.ceil(q / p.packKg);
 const unitOf = (p, s) => { const b = priceOf(p.variants[s.v]); if (!b) return null; const c = CONFIG.cheque; return s.m && c ? Math.round(b * (1 + c.monthlyPct / 100 * s.m) / 1000) * 1000 : b; };
-const grp = n => `<span class="fl">${fa(n).split("٬").map(g => `<span class="g">${g}</span>`).join("")}</span>`;
+const grp = n => `<span class="fl">${irr(n).split("٬").map(g => `<span class="g">${g}</span>`).join("<span>٬</span>")}</span>`;
 const ARROW = `<svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>`;
 $("#prods").innerHTML = PRODUCTS.map((p, k) => {
   const vi = p.variants.findIndex(v => priceOf(v));
@@ -780,16 +783,16 @@ function renderP(pid, first){
   const p = PRODUCTS.find(x => x.id === pid), s = SEL[pid], box = $(`.pinfo[data-pid="${pid}"]`);
   const cash = priceOf(p.variants[s.v]), u = unitOf(p, s), pl = box.querySelector(".pline");
   if (cash){
-    if (!pl.querySelector(".pnum")) pl.innerHTML = `<span class="pnum num"></span><span class="pu">تومان <small>/ هر کیلو</small></span>`;
+    if (!pl.querySelector(".pnum")) pl.innerHTML = `<span class="pnum num"></span><span class="pu">ریال <small>/ هر کیلو</small></span>`;
     const el = pl.querySelector(".pnum"); el.dataset.flow = cash;
-    if (box.closest(".pg").classList.contains("on")) flow(el, cash, 0); else { el.textContent=fa(cash); el._t=null; }
+    if (box.closest(".pg").classList.contains("on")) flow(el, cash, 0); else { el.textContent=irr(cash); el._t=null; }
   } else pl.innerHTML = `<span class="pask">قیمت روز: استعلام</span>`;
   box.querySelector(".pnote").textContent = cash ? `نقد • بدون ارزش افزوده • معتبر تا ${vuTxt}` : "قیمت روز را در یک پیام برایتان می‌فرستیم.";
   box.querySelector(".q").textContent = qtyTxt(s.q);
   box.querySelector(".bags").textContent = `${faN(bagsOf(p, s.q))} کیسه`;
   box.querySelector(".qm").disabled = s.q <= p.moqKg;
   const tv = box.querySelector(".tv");
-  tv.innerHTML = u ? `${grp(u * s.q * (1 + CONFIG.vat))}<em>تومان</em>` : `<em>پس از استعلام</em>`;
+  tv.innerHTML = u ? `${grp(u * s.q * (1 + CONFIG.vat))}<em>ریال</em>` : `<em>پس از استعلام</em>`;
   if (!first){ tv.classList.remove("tick"); void tv.offsetWidth; tv.classList.add("tick"); }
 }
 PRODUCTS.forEach(p => renderP(p.id, true));
@@ -854,13 +857,13 @@ $("#fList").textContent = faN(listNo); $("#fTerms").textContent = faN(listNo + 1
 /* ---------- ledger ---------- */
 const rows = []; PRODUCTS.forEach(p => p.variants.forEach(v => rows.push({p, v})));
 function renderLedger(){
-$("#ledger").innerHTML = rows.map(({p, v}) => { const x = priceOf(v); return `<div class="lrow" data-go="${p.id}" data-variant="${variantKeys.get(v.label)}" role="link" tabindex="0"><span class="t">${esc(vName(p, v))}<small>${esc(p.brand)}</small></span><span class="dl"></span>${x ? `<span class="pp num" data-flow="${x}">${fa(x)}</span>` : `<span class="pp ask">استعلام</span>`}</div>`; }).join("");
+$("#ledger").innerHTML = rows.map(({p, v}) => { const x = priceOf(v); return `<div class="lrow" data-go="${p.id}" data-variant="${variantKeys.get(v.label)}" role="link" tabindex="0"><span class="t">${esc(vName(p, v))}<small>${esc(p.brand)}</small></span><span class="dl"></span>${x ? `<span class="pp num" data-flow="${x}">${irr(x)}</span>` : `<span class="pp ask">استعلام</span>`}</div>`; }).join("");
 if ($("#listPg").classList.contains("on")) $("#ledger").querySelectorAll("[data-flow]").forEach(el => flow(el,+el.dataset.flow));
 }
 renderLedger();
 function renderStamp(){
   const status = liveState === "live" ? "به‌روزرسانی آنلاین" : liveState === "pending" ? "در حال بررسی آنلاین • نسخه ذخیره‌شده" : "ارتباط یا داده نامعتبر • نسخه آخر";
-  $("#stamp").innerHTML = `<span>تومان • هر کیلو • نقد • بدون ارزش افزوده</span><span>${status} • ${updTxt}، ${jal(upd,{hour:"2-digit",minute:"2-digit",hourCycle:"h23"})} تهران • ${expired ? "منقضی؛ استعلام" : "معتبر تا "+vuTxt}</span>`;
+  $("#stamp").innerHTML = `<span>ریال • هر کیلو • نقد • بدون ارزش افزوده</span><span>${status} • ${updTxt}، ${jal(upd,{hour:"2-digit",minute:"2-digit",hourCycle:"h23"})} تهران • ${expired ? "منقضی؛ استعلام" : "معتبر تا "+vuTxt}</span>`;
 }
 renderStamp();
 $("#sealD").textContent = jal(upd, {day:"numeric", month:"long"});
@@ -1028,7 +1031,7 @@ function openReq(pid){
   TR.ev("req", req.pid ? [req.pid, SEL[req.pid].v, SEL[req.pid].q, SEL[req.pid].m] : "");
   const Q = quoteOf(req.pid);
   $("#rqSum").innerHTML = Q
-    ? `<b>${esc(vName(Q.p, Q.v))}</b> • ${qtyTxt(Q.s.q)} (${faN(Q.bags)} کیسه)<br>${Q.total ? `جمع با ارزش افزوده: <b class="num">${fa(Q.total)}</b> تومان${Q.s.m ? ` • چک ${faN(Q.s.m)} ماهه` : " • نقد"}` : "قیمت روز: استعلام"}<small>تحویل درب انبار ${esc(CONFIG.warehouse)}${Q.p.status === "incoming" && Q.p.eta ? ` • از محموله ${esc(Q.p.eta)}` : ""}</small>`
+    ? `<b>${esc(vName(Q.p, Q.v))}</b> • ${qtyTxt(Q.s.q)} (${faN(Q.bags)} کیسه)<br>${Q.total ? `جمع با ارزش افزوده: <b class="num">${irr(Q.total)}</b> ریال${Q.s.m ? ` • چک ${faN(Q.s.m)} ماهه` : " • نقد"}` : "قیمت روز: استعلام"}<small>تحویل درب انبار ${esc(CONFIG.warehouse)}${Q.p.status === "incoming" && Q.p.eta ? ` • از محموله ${esc(Q.p.eta)}` : ""}</small>`
     : `همه محصولات کاتالوگ<small>بگویید چه محصولی و چه مقدار؛ پیش‌فاکتور رسمی می‌فرستیم.</small>`;
   const list = OPTS.filter(o => Q || o[0] !== "pf");
   $("#opts").innerHTML = list.map(([k, t, d, ic], i) => `<button class="opt${i ? "" : " pri"}" data-o="${k}"><span class="oi"><svg viewBox="0 0 24 24">${ICO[ic]}</svg></span><span class="ot"><b>${t}</b><small>${d}</small></span><svg class="oa" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>`).join("");
@@ -1118,7 +1121,7 @@ function drawPF(Q, no){
   if (co) T(co, M + bw - 28, y + 96, 30, 700); else HL(y + 100, M + 40, M + bw - 28, "#cfc3b4", 2);
   // table
   y = y + bh + 56;
-  const cols = [["ردیف", 76], ["شرح کالا", 0], ["مقدار (کیلو)", 150], ["تعداد کیسه", 130], ["فی (تومان/کیلو)", 214], ["مبلغ (تومان)", 250]];
+  const cols = [["ردیف", 76], ["شرح کالا", 0], ["مقدار (کیلو)", 150], ["تعداد کیسه", 130], ["فی (ریال/کیلو)", 214], ["مبلغ (ریال)", 250]];
   const fixed = cols.reduce((a, x) => a + x[1], 0); cols[1][1] = W - 2 * M - fixed;
   let x = W - M; const cx = cols.map(([n, w]) => { const r = {r: x, l: x - w, m: x - w / 2}; x -= w; return r; });
   BOX(M, y, W - 2 * M, 66, 14, "#F3EBDD");
@@ -1132,16 +1135,16 @@ function drawPF(Q, no){
   fit(`${Q.p.brand} • ${Q.p.origin} • کیسه ${faN(Q.p.packKg)} کیلویی`, cx[1].r - 20, ry + 128, 20, 400, MUTE, dw);
   T(fa(Q.s.q), cx[2].m, ry + 86, 26, 400, INK, "center");
   T(fa(Q.bags), cx[3].m, ry + 86, 26, 400, INK, "center");
-  T(fa(Q.u), cx[4].m, ry + 86, 26, 400, INK, "center");
-  T(fa(Q.sub), cx[5].m, ry + 86, 26, 700, INK, "center");
+  T(irr(Q.u), cx[4].m, ry + 86, 26, 400, INK, "center");
+  T(irr(Q.sub), cx[5].m, ry + 86, 26, 700, INK, "center");
   HL(ry + rh); for (let i = 1; i < cols.length; i++){ c.strokeStyle = LINE; c.lineWidth = 2; c.beginPath(); c.moveTo(cx[i].r, y + 66); c.lineTo(cx[i].r, ry + rh); c.stroke(); }
   // totals
   y = ry + rh + 30; const tw = 640, tl = M, tr = M + tw;
-  const rowT = (lab, val, bold, fill) => { if (fill) BOX(tl, y - 44, tw, 64, 14, fill); T(lab, tr - 24, y, bold ? 26 : 23, bold ? 700 : 400, bold ? "#fff" : INK); c.direction = "rtl"; T(`${fa(val)} تومان`, tl + 24, y, bold ? 28 : 24, bold ? 700 : 400, bold ? "#fff" : INK, "left"); y += 70; };
+  const rowT = (lab, val, bold, fill) => { if (fill) BOX(tl, y - 44, tw, 64, 14, fill); T(lab, tr - 24, y, bold ? 26 : 23, bold ? 700 : 400, bold ? "#fff" : INK); c.direction = "rtl"; T(`${irr(val)} ریال`, tl + 24, y, bold ? 28 : 24, bold ? 700 : 400, bold ? "#fff" : INK, "left"); y += 70; };
   y += 30; rowT("جمع کالا", Q.sub); rowT(`ارزش افزوده ${faN(CONFIG.vat * 100)}٪`, Q.vat); rowT("مبلغ قابل پرداخت", Q.total, true, INK);
   T("پرداخت", W - M, ry + rh + 74, 21, 400, MUTE); T(Q.s.m ? `چک ${faN(Q.s.m)} ماهه` : "نقد", W - M, ry + rh + 116, 28, 700);
   T("تحویل", W - M - 300, ry + rh + 74, 21, 400, MUTE); T(`درب انبار ${CONFIG.warehouse}`, W - M - 300, ry + rh + 116, 28, 700);
-  y = wrap(`مبلغ به حروف: ${WORDS(Q.total)} تومان`, W - M, y + 18, W - 2 * M, 22, 400, INK, 36) + 70;
+  y = wrap(`مبلغ به حروف: ${WORDS(Number(rial(Q.total)))} ریال`, W - M, y + 18, W - 2 * M, 22, 400, INK, 36) + 70;
   // terms
   HL(y - 30); T("شرایط", W - M, y + 10, 24, 700, AMB); y += 56;
   const terms = [
@@ -1269,7 +1272,7 @@ setInterval(()=>{if(expired!== (!Number.isFinite(+vu)||Date.now()>=+vu))refreshP
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){refreshPriceViews(false);refreshPrices();}});
 window.addEventListener("online",refreshPrices);
 window.addEventListener("pageshow",e=>{ if(e.persisted){refreshPriceViews(false);refreshPrices();} });
-window.addEventListener("beforeprint",()=>{refreshPriceViews(false); $$(".pg [data-flow]").forEach(el=>{el.textContent=fa(+el.dataset.flow);el._t=null;});});
+window.addEventListener("beforeprint",()=>{refreshPriceViews(false); $$(".pg [data-flow]").forEach(el=>{el.textContent=irr(+el.dataset.flow);el._t=null;});});
 
 }
 </script>
